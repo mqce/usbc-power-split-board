@@ -1,0 +1,6 @@
+copper-out/
+.copper/
+*.lck
+*-backups/
+fp-info-cache
+~*
