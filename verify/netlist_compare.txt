@@ -1,9 +1,9 @@
-OK   GND: 15 pins
+OK   GND: 12 pins
 OK   VBUS_RAW: 3 pins
 OK   5V_SERVO: 6 pins
 OK   5V_ESP: 4 pins
 OK   CC1: 2 pins
 OK   CC2: 2 pins
 OK   LED_A: 2 pins
-nets in board not in intent: []; unnamed nets: []; unconnected (NC) nets: 6
+nets in board not in intent: []; unnamed nets: []; unconnected (NC) nets: 0
 RESULT PASS

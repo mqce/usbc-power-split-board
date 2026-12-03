@@ -1,0 +1,212 @@
+(footprint "USB-C-SMD_10P-P1.00-L6.8-W8.9"
+	(version 20241229)
+	(generator "copper_kicad")
+	(generator_version "1.0")
+	(layer "F.Cu")
+	(descr "TYPE-C-31-M-17 (C283540) SMD — -30℃~+80℃ 1 20V 3,000 Cycles 5A 6.8mm 6P Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS | Source: JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad | easyeda:ee744fa23ef34e2db64874732f1fcd05")
+	(tags "C283540 TYPE-C-31-M-17 LCSC JLCPCB")
+	(property "Reference" "REF**"
+		(at 0 -3.7 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "USB-C-SMD_10P-P1.00-L6.8-W8.9"
+		(at 0 5.71 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "TYPE-C-31-M-17 (C283540) SMD — -30℃~+80℃ 1 20V 3,000 Cycles 5A 6.8mm 6P Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS | Source: JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad | easyeda:ee744fa23ef34e2db64874732f1fcd05"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_circle
+		(center -4.4701 -2.2499)
+		(end -4.4201 -2.2499)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy -3.5 4.575)
+			(xy -3.5 -0.9249)
+			(xy 3.5 -0.9249)
+			(xy 3.5 4.575)
+			(xy 3 4.575)
+			(xy 3 -0.4249)
+			(xy -3 -0.4249)
+			(xy -3 4.575)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+	)
+	(fp_poly
+		(pts
+			(xy -4.47 4.65)
+			(xy -4.47 -2.15)
+			(xy 4.47 -2.15)
+			(xy 4.47 4.65)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -4.41 4.6502)
+		(end 4.4099 4.6502)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.4 4.6502)
+		(end -4.4 3.2702)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.4094 4.6507)
+		(end 4.4094 3.2996)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.4 -0.4399)
+		(end -4.4 0.8002)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.4 -0.4878)
+		(end 4.4 0.7521)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_rect
+		(start -5.12 -2.9)
+		(end 5.12 4.91)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "0" thru_hole oval
+		(at 4.32 -1.7498)
+		(size 1.1 1.8)
+		(drill oval 0.6 1.2)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "0" thru_hole oval
+		(at -4.32 -1.7498)
+		(size 1.1 1.8)
+		(drill oval 0.6 1.2)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "0" thru_hole oval
+		(at 4.32 2.05)
+		(size 1.1 1.8)
+		(drill oval 0.6 1.2)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "0" thru_hole oval
+		(at -4.32 2.05)
+		(size 1.1 1.8)
+		(drill oval 0.6 1.2)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "1" smd rect
+		(at -2.7495 -2.05)
+		(size 0.8 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "2" smd rect
+		(at -1.5202 -2.05)
+		(size 0.76 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "3" smd rect
+		(at -0.5004 -2.05)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "4" smd rect
+		(at 0.5004 -2.05)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "5" smd rect
+		(at 1.5202 -2.05)
+		(size 0.76 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "6" smd rect
+		(at 2.7495 -2.05)
+		(size 0.8 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+)

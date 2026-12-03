@@ -1,0 +1,304 @@
+(footprint "TYPE-C-SMD_TYPE-C-6P-073"
+	(version 20241229)
+	(generator "copper_kicad")
+	(generator_version "1.0")
+	(layer "F.Cu")
+	(descr "TYPE-C 6P(073) (C668623) SMD — -30℃~+80℃ 1 10 thousand cycles 3A 5V 6.8mm 6P Black Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS | Source: JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad | easyeda:194933f2eb89432881108912eb9f9f52")
+	(tags "C668623 TYPE-C 6P(073) LCSC JLCPCB")
+	(property "Reference" "REF**"
+		(at 0 -3.78 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TYPE-C-SMD_TYPE-C-6P-073"
+		(at 0 5.78 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "TYPE-C 6P(073) (C668623) SMD — -30℃~+80℃ 1 10 thousand cycles 3A 5V 6.8mm 6P Black Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS | Source: JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad | easyeda:194933f2eb89432881108912eb9f9f52"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_circle
+		(center -4.47 -2.4251)
+		(end -4.42 -2.4251)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy 0.0001 4.225)
+			(xy -0.0999 4.225)
+			(xy -0.0999 2.225)
+			(xy 0.1001 2.225)
+			(xy 0.1001 4.225)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+	)
+	(fp_poly
+		(pts
+			(xy -0.4999 4.225)
+			(xy 0.5 4.225)
+			(xy 0.0001 4.725)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+	)
+	(fp_poly
+		(pts
+			(xy -4.4699 4.7249)
+			(xy -4.4699 -2.0751)
+			(xy 4.4701 -2.0751)
+			(xy 4.4701 4.7249)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy 2.3001 -2.7251)
+			(xy 3.1 -2.7251)
+			(xy 3.1 -1.5251)
+			(xy 2.3001 -1.5251)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Paste")
+	)
+	(fp_poly
+		(pts
+			(xy -3.0997 -2.7251)
+			(xy -2.2997 -2.7251)
+			(xy -2.2997 -1.5252)
+			(xy -3.0997 -1.5252)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Paste")
+	)
+	(fp_line
+		(start 3.3311 -2.075)
+		(end 3.5408 -2.075)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.3291 -2.075)
+		(end -3.331 -2.075)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 3.3292 -2.075)
+		(end 3.5408 -2.075)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.5407 -2.075)
+		(end -3.3291 -2.075)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.4999 -0.475)
+		(end -4.4999 -0.5171)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.4999 -0.475)
+		(end -4.4999 0.9673)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.5001 0.925)
+		(end 4.5001 -0.5251)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.5007 3.3262)
+		(end -4.5007 3.3033)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.5007 3.3033)
+		(end -4.5007 4.7257)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.5007 4.7257)
+		(end 4.5011 4.7257)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.5011 4.7257)
+		(end 4.5011 3.3262)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_rect
+		(start -5.07 -2.98)
+		(end 5.07 4.98)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "7" thru_hole oval
+		(at -4.3199 -1.675)
+		(size 1 1.7)
+		(drill oval 0.5 1.2)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "7" thru_hole oval
+		(at 4.3199 -1.675)
+		(size 1 1.7)
+		(drill oval 0.5 1.2)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "7" thru_hole oval
+		(at -4.3199 2.1251)
+		(size 1 1.7)
+		(drill oval 0.5 1.2)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "7" thru_hole oval
+		(at 4.3199 2.1251)
+		(size 1 1.7)
+		(drill oval 0.5 1.2)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "A5" smd rect
+		(at -0.5 -2.1251)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "A9" smd rect
+		(at 1.52 -2.1251)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "A12" smd rect
+		(at 2.7501 -2.1251)
+		(size 0.8 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "B5" smd rect
+		(at 0.5 -2.1251)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "B9" smd rect
+		(at -1.52 -2.1251)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "B12" smd rect
+		(at -2.7499 -2.1251)
+		(size 0.8 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+)
