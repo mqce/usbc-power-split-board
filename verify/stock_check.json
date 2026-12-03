@@ -1,0 +1,173 @@
+{
+ "checked_at": "2026-12-03 18:39 JST",
+ "parts": {
+  "C165948": {
+   "jlc": {
+    "stock": 364552,
+    "type": "expand",
+    "pref": false,
+    "mpn": "TYPE-C-31-M-12",
+    "price": 0.1872
+   },
+   "lcsc": {
+    "stock": 344220,
+    "mpn": "TYPE-C-31-M-12",
+    "price": 0.1888
+   }
+  },
+  "C18198349": {
+   "jlc": {
+    "stock": 76122,
+    "type": "expand",
+    "pref": false,
+    "mpn": "1812L300/16GR",
+    "price": 0.0695
+   },
+   "lcsc": {
+    "stock": 76120,
+    "mpn": "1812L300/16GR",
+    "price": 0.07
+   }
+  },
+  "C19077523": {
+   "jlc": {
+    "stock": 97776,
+    "type": "expand",
+    "pref": true,
+    "mpn": "SMAJ5.0A",
+    "price": 0.0407
+   },
+   "lcsc": {
+    "stock": 76640,
+    "mpn": "SMAJ5.0A",
+    "price": 0.0411
+   }
+  },
+  "C8678": {
+   "jlc": {
+    "stock": 1922576,
+    "type": "base",
+    "pref": false,
+    "mpn": "SS34",
+    "price": 0.0345
+   },
+   "lcsc": {
+    "stock": 1097980,
+    "mpn": "SS34",
+    "price": 0.0347
+   }
+  },
+  "C4747954": {
+   "jlc": {
+    "stock": 164418,
+    "type": "expand",
+    "pref": false,
+    "mpn": "RST470UF10V029",
+    "price": 0.0395
+   },
+   "lcsc": {
+    "stock": 164420,
+    "mpn": "RST470UF10V029",
+    "price": 0.032
+   }
+  },
+  "C37308": {
+   "jlc": {
+    "stock": 406325,
+    "type": "expand",
+    "pref": false,
+    "mpn": "RVT1C101M0605",
+    "price": 0.0276
+   },
+   "lcsc": {
+    "stock": 404900,
+    "mpn": "RVT1C101M0605",
+    "price": 0.026
+   }
+  },
+  "C15850": {
+   "jlc": {
+    "stock": 5471239,
+    "type": "base",
+    "pref": false,
+    "mpn": "CL21A106KAYNNNE",
+    "price": 0.0302
+   },
+   "lcsc": {
+    "stock": 2000,
+    "mpn": "CL21A106KAYNNNE",
+    "price": 0.0305
+   }
+  },
+  "C25905": {
+   "jlc": {
+    "stock": 4328841,
+    "type": "base",
+    "pref": false,
+    "mpn": "0402WGF5101TCE",
+    "price": 0.0008
+   },
+   "lcsc": {
+    "stock": 1090400,
+    "mpn": "0402WGF5101TCE",
+    "price": 0.0008
+   }
+  },
+  "C11702": {
+   "jlc": {
+    "stock": 25564169,
+    "type": "base",
+    "pref": false,
+    "mpn": "0402WGF1001TCE",
+    "price": 0.001
+   },
+   "lcsc": {
+    "stock": 12353900,
+    "mpn": "0402WGF1001TCE",
+    "price": 0.001
+   }
+  },
+  "C2286": {
+   "jlc": {
+    "stock": 7925230,
+    "type": "base",
+    "pref": false,
+    "mpn": "KT-0603R",
+    "price": 0.0077
+   },
+   "lcsc": {
+    "stock": 5284600,
+    "mpn": "KT-0603R",
+    "price": 0.0078
+   }
+  },
+  "C474881": {
+   "jlc": {
+    "stock": 166911,
+    "type": "expand",
+    "pref": false,
+    "mpn": "KF301-5.0-2P",
+    "price": 0.1018
+   },
+   "lcsc": {
+    "stock": 166910,
+    "mpn": "KF301-5.0-2P",
+    "price": 0.1028
+   }
+  },
+  "C158012": {
+   "jlc": {
+    "stock": 373920,
+    "type": "expand",
+    "pref": false,
+    "mpn": "B2B-XH-A(LF)(SN)",
+    "price": 0.0372
+   },
+   "lcsc": {
+    "stock": 373900,
+    "mpn": "B2B-XH-A(LF)(SN)",
+    "price": 0.0376
+   }
+  }
+ }
+}

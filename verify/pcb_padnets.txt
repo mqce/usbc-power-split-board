@@ -1,0 +1,9 @@
+OK   GND 14
+OK   VBUS_RAW 5
+OK   5V_SERVO 6
+OK   5V_ESP 4
+OK   CC1 2
+OK   CC2 2
+OK   LED_A 2
+NC pads: ['J1.A6', 'J1.A7', 'J1.A8', 'J1.B6', 'J1.B7', 'J1.B8']
+pads matched 35 RESULT PASS
