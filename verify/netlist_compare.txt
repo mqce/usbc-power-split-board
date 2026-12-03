@@ -1,5 +1,5 @@
-OK   GND: 14 pins
-OK   VBUS_RAW: 5 pins
+OK   GND: 15 pins
+OK   VBUS_RAW: 3 pins
 OK   5V_SERVO: 6 pins
 OK   5V_ESP: 4 pins
 OK   CC1: 2 pins
