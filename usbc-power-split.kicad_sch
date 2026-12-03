@@ -3372,10 +3372,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "2e543442-c97d-40d7-bdc0-2fb575c85f11")
 		(property "Reference" "C1"
@@ -3398,7 +3398,7 @@
 				)
 			)
 		)
-		(property "Footprint" "copper-lcsc:CAP-SMD_BD6.3-L6.6-W6.6-LS7.2-FD"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
 			(at 215.9 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3420,7 +3420,7 @@
 				)
 			)
 		)
-		(property "Description" "-40℃~+105℃ 10V 2000hrs@105℃ 290mA@120Hz 470uF 6.3mm 7.7mm ±20% SMD,D6.3xL7.7mm Aluminum Electrolytic Capacitors - SMD ROHS"
+		(property "Description" "THT radial D6.3 P2.50, hand-solder, DNP (not assembled by JLC)"
 			(at 215.9 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3922,10 +3922,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "4e313d41-439f-4bb5-b1cd-6b14c9daf0ba")
 		(property "Reference" "C2"
@@ -3948,7 +3948,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
 			(at 205.74 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3970,7 +3970,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+105℃ 100uF 16V 2000hrs@105℃ 5.4mm 6.3mm ±20% SMD,D6.3xL5.4mm Aluminum Electrolytic Capacitors - SMD ROHS"
+		(property "Description" "THT radial D6.3 P2.50, hand-solder, DNP (not assembled by JLC); 470uF 10V 6.3mm also fits"
 			(at 205.74 110.49 0)
 			(hide yes)
 			(show_name no)

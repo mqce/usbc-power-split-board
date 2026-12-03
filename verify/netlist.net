@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/workspace/kicad-mcp-eval/design/usbc-power-split/usbc-power-split.kicad_sch")
-		(date "2026-12-03T09:45:37")
+		(date "2026-12-03T11:48:07")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -57,9 +57,9 @@
 		(comp
 			(ref "C1")
 			(value "470uF 10V")
-			(footprint "copper-lcsc:CAP-SMD_BD6.3-L6.6-W6.6-LS7.2-FD")
+			(footprint "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
 			(datasheet "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401241035_KNSCHA-RST470UF10V029_C4747954.pdf")
-			(description "-40℃~+105℃ 10V 2000hrs@105℃ 290mA@120Hz 470uF 6.3mm 7.7mm ±20% SMD,D6.3xL7.7mm Aluminum Electrolytic Capacitors - SMD ROHS")
+			(description "THT radial D6.3 P2.50, hand-solder, DNP (not assembled by JLC)")
 			(fields
 				(field
 					(name "LCSC") "C4747954")
@@ -70,11 +70,11 @@
 				(field
 					(name "JLC Class") "Extended")
 				(field
-					(name "Footprint") "copper-lcsc:CAP-SMD_BD6.3-L6.6-W6.6-LS7.2-FD")
+					(name "Footprint") "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
 				(field
 					(name "Datasheet") "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401241035_KNSCHA-RST470UF10V029_C4747954.pdf")
 				(field
-					(name "Description") "-40℃~+105℃ 10V 2000hrs@105℃ 290mA@120Hz 470uF 6.3mm 7.7mm ±20% SMD,D6.3xL7.7mm Aluminum Electrolytic Capacitors - SMD ROHS")
+					(name "Description") "THT radial D6.3 P2.50, hand-solder, DNP (not assembled by JLC)")
 			)
 			(libsource
 				(lib "Device")
@@ -106,6 +106,15 @@
 				(value "usbc-power-split.kicad_sch")
 			)
 			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
+				(name "dnp")
+			)
+			(property
 				(name "ki_keywords")
 				(value "cap capacitor")
 			)
@@ -135,9 +144,9 @@
 		(comp
 			(ref "C2")
 			(value "100uF 16V")
-			(footprint "Capacitor_SMD:CP_Elec_6.3x5.4")
+			(footprint "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
 			(datasheet "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Honor-Elec-RVT1C101M0605_C37308.pdf")
-			(description "-55℃~+105℃ 100uF 16V 2000hrs@105℃ 5.4mm 6.3mm ±20% SMD,D6.3xL5.4mm Aluminum Electrolytic Capacitors - SMD ROHS")
+			(description "THT radial D6.3 P2.50, hand-solder, DNP (not assembled by JLC); 470uF 10V 6.3mm also fits")
 			(fields
 				(field
 					(name "LCSC") "C37308")
@@ -148,11 +157,11 @@
 				(field
 					(name "JLC Class") "Extended")
 				(field
-					(name "Footprint") "Capacitor_SMD:CP_Elec_6.3x5.4")
+					(name "Footprint") "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
 				(field
 					(name "Datasheet") "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Honor-Elec-RVT1C101M0605_C37308.pdf")
 				(field
-					(name "Description") "-55℃~+105℃ 100uF 16V 2000hrs@105℃ 5.4mm 6.3mm ±20% SMD,D6.3xL5.4mm Aluminum Electrolytic Capacitors - SMD ROHS")
+					(name "Description") "THT radial D6.3 P2.50, hand-solder, DNP (not assembled by JLC); 470uF 10V 6.3mm also fits")
 			)
 			(libsource
 				(lib "Device")
@@ -182,6 +191,15 @@
 			(property
 				(name "Sheetfile")
 				(value "usbc-power-split.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
+				(name "dnp")
 			)
 			(property
 				(name "ki_keywords")
