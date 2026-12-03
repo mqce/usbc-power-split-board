@@ -1,0 +1,240 @@
+(footprint "LED-SMD_L1.6-W0.8-R-RD"
+	(version 20241229)
+	(generator "copper_kicad")
+	(generator_version "1.0")
+	(layer "F.Cu")
+	(descr "KT-0603R (C2286) 0603 — -40℃~+85℃ 1.6mm x 0.8mm square LED 1.8V~2.4V 120° 20mA 300mcd 40mW 615nm~630nm 645nm Discrete Diode Red Water Clear 0603 | Source: JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad | easyeda:5294e4298d7a4d9d966148b3893abd7c")
+	(tags "C2286 KT-0603R LCSC JLCPCB")
+	(property "Reference" "REF**"
+		(at 0 -1.76 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED-SMD_L1.6-W0.8-R-RD"
+		(at 0 1.76 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "KT-0603R (C2286) 0603 — -40℃~+85℃ 1.6mm x 0.8mm square LED 1.8V~2.4V 120° 20mA 300mcd 40mW 615nm~630nm 645nm Discrete Diode Red Water Clear 0603 | Source: JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad | easyeda:5294e4298d7a4d9d966148b3893abd7c"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_circle
+		(center 0.7999 -0.4)
+		(end 0.8499 -0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts
+			(xy -1.0264 -0.1439)
+			(xy -0.4182 -0.1439)
+			(xy -0.4182 0.0098)
+			(xy -1.0291 0.0098)
+			(xy -1.0291 0.0031)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+	)
+	(fp_poly
+		(pts
+			(xy 0.4619 -0.1319)
+			(xy 1.0701 -0.1319)
+			(xy 1.0701 0.0218)
+			(xy 0.4592 0.0218)
+			(xy 0.4592 0.0151)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+	)
+	(fp_poly
+		(pts
+			(xy 0.6917 0.2637)
+			(xy 0.6917 -0.3446)
+			(xy 0.8454 -0.3446)
+			(xy 0.8454 0.2664)
+			(xy 0.8387 0.2664)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+	)
+	(fp_poly
+		(pts
+			(xy -0.8 -0.4)
+			(xy 0.8 -0.4)
+			(xy 0.8 0.4)
+			(xy -0.8 0.4)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 0.2007 -0.701)
+		(end 1.4707 -0.701)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.4707 -0.701)
+		(end 1.4707 0.7011)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.4707 0.7011)
+		(end 0.2007 0.7011)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.09 -0.002)
+		(end -0.1189 -0.0001)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.3 -0.7)
+		(end -1.4 -0.7)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.4 -0.7)
+		(end -1.7 -0.3999)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.7 -0.3999)
+		(end -1.7 0.4)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.7 0.4)
+		(end -1.4 0.7001)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.4 0.7001)
+		(end -0.3 0.7001)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.09 -0.3999)
+		(end 0.09 0.38)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_rect
+		(start -1.95 -0.96)
+		(end 1.73 0.96)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 0.7501 0.0001)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "2" smd rect
+		(at -0.75 0.0001)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+)

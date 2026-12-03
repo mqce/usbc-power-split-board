@@ -289,4 +289,15 @@
 		(drill 0.6)
 		(layers "*.Cu" "*.Mask")
 	)
+	(model "${KIPRJMOD}/libs/copper-lcsc.3dshapes/USB-C_SMD-TYPE-C-31-M-12_1.step"
+		(offset
+			(xyz 0 -2.45 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -180)
+		)
+	)
 )
