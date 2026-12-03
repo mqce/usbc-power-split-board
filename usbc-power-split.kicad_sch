@@ -5049,7 +5049,7 @@
 		(fields_autoplaced yes)
 		(uuid "d08312bd-f4e0-4af2-ab1a-723c161c6827")
 		(property "Reference" "R3"
-			(at 174.95 63.824 90)
+			(at 176.53 63.8302 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5058,8 +5058,8 @@
 				)
 			)
 		)
-		(property "Value" "1k"
-			(at 178.23 63.824 90)
+		(property "Value" "10k"
+			(at 176.53 68.453 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5079,7 +5079,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705924167974912"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
 			(at 176.53 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -5101,7 +5101,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C11702"
+		(property "LCSC" "C25744"
 			(at 176.53 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -5112,7 +5112,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1001TCE"
+		(property "MPN" "0402WGF1002TCE"
 			(at 176.53 66.04 90)
 			(hide yes)
 			(show_name no)

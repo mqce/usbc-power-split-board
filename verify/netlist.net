@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/workspace/kicad-mcp-eval/design/usbc-power-split/usbc-power-split.kicad_sch")
-		(date "2026-12-03T11:48:07")
+		(date "2026-12-03T11:55:20")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -1066,15 +1066,15 @@
 		)
 		(comp
 			(ref "R3")
-			(value "1k")
+			(value "10k")
 			(footprint "Resistor_SMD:R_0402_1005Metric")
-			(datasheet "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705924167974912")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf")
 			(description "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS")
 			(fields
 				(field
-					(name "LCSC") "C11702")
+					(name "LCSC") "C25744")
 				(field
-					(name "MPN") "0402WGF1001TCE")
+					(name "MPN") "0402WGF1002TCE")
 				(field
 					(name "Manufacturer") "UNI ROYAL Uniroyal Elec")
 				(field
@@ -1082,7 +1082,7 @@
 				(field
 					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
-					(name "Datasheet") "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705924167974912")
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf")
 				(field
 					(name "Description") "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS")
 			)
@@ -1093,11 +1093,11 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C11702")
+				(value "C25744")
 			)
 			(property
 				(name "MPN")
-				(value "0402WGF1001TCE")
+				(value "0402WGF1002TCE")
 			)
 			(property
 				(name "Manufacturer")

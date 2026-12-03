@@ -9,7 +9,7 @@ next to the +5V pin.
 Chain: USB-C (J1, CC1/CC2 5.1k each) -> F1 PTC 3A hold (1812) -> 5V_SERVO node
   - D1 SMAJ5.0A TVS (5V_SERVO -> GND)
   - C1 470uF/10V THT radial CP_Radial_D6.3mm_P2.50mm (DNP, hand-solder) -> J2
-  - R3 1k + D3 LED (power indicator)
+  - R3 10k + D3 LED (dim power indicator)
   - D2 SS34 (anode 5V_SERVO, cathode 5V_ESP) -> C2 100uF/16V THT radial
       (same D6.3 P2.50 footprint, DNP, hand-solder; a 470uF 10V 6.3mm also fits)
       + C3 10uF 0805 SMD -> J3 JST XH 2P
