@@ -1,7 +1,7 @@
 # usbc-power-split (5V split, USB-C -> servo + ESP32-S3)
 
 Upstream of the ws2 half-duplex servo adapter (its J4 = KF301-5.0-2P C474881).
-Board 34.0 x 21.5 mm, 2 layers, 1.6 mm, no mounting holes.
+Board 34.0 x 24.3 mm, 2 layers, 1.6 mm. Two NPTH M2 mounting holes (H1/H2, MountingHole_2.2mm_M2, 2.2 mm drill, 4.4 mm copper keepout, 4.9 mm courtyard) at the left corners only: H1 (103.00, 101.60), H2 (103.00, 119.90) in KiCad mm (origin of the board is (100, 98.6)). Hole centers are 3.00 mm from the left and top/bottom edges, and 4.03 mm from the J1 USB-C courtyard (4.63–4.68 mm from the J1 fab body). Excluded from BOM and CPL. Board grew 2.8 mm in height from 21.5 mm so a 5 mm washer stays on the board and the hole stays ≥3.5 mm from J1.
 USB-C is SHOU HAN TYPE-C 6P (C456012, JLC Extended, 3A, EasyEDA footprint):
 VBUS A9/B9, GND A12/B12, CC1 A5, CC2 B5, shell legs pin 7. Front flush with
 the left board edge. J2 and J3 both face the right edge (wire/plug entry on
