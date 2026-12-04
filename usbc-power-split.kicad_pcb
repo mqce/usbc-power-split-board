@@ -6529,17 +6529,6 @@
 		(layer "Edge.Cuts")
 		(uuid "3281978e-e70a-4a04-8e3c-6e0d98170437")
 	)
-	(gr_text "5V/3A USB-C charger only"
-		(at 125.5 100 0)
-		(layer "F.SilkS")
-		(uuid "e6eb8e64-3c77-438b-95c8-d5f9d056e2eb")
-		(effects
-			(font
-				(size 0.7 0.7)
-				(thickness 0.15)
-			)
-		)
-	)
 	(gr_text "5V SPLIT v1"
 		(at 118 99.85 0)
 		(layer "F.SilkS")
