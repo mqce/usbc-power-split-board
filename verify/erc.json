@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/erc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-04T02:21:23",
+    "date": "2026-12-04T20:01:23",
     "ignored_checks": [
         {
             "description": "Global label only appears once in the schematic",
@@ -29,7 +29,593 @@
         {
             "path": "/",
             "uuid_path": "/df7266eb-a56a-4a9f-9afa-60999ce1c1c0",
-            "violations": []
+            "violations": [
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'MountingHole' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル H1 [MountingHole]",
+                            "pos": {
+                                "x": 60.96,
+                                "y": 50.8
+                            },
+                            "uuid": "16488515-e3f4-4f7f-9846-33f8651bb109"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'Mechanical' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル H1 [MountingHole]",
+                            "pos": {
+                                "x": 60.96,
+                                "y": 50.8
+                            },
+                            "uuid": "16488515-e3f4-4f7f-9846-33f8651bb109"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'power' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル #PWR10 [GND]",
+                            "pos": {
+                                "x": 68.58,
+                                "y": 71.12
+                            },
+                            "uuid": "790a24ad-1253-4674-9716-2f234dbc4ab0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'power' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル #PWR11 [GND]",
+                            "pos": {
+                                "x": 68.58,
+                                "y": 83.82
+                            },
+                            "uuid": "e4115be0-22c0-430c-acb1-f74318cfcbdf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'MountingHole' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル H2 [MountingHole]",
+                            "pos": {
+                                "x": 76.2,
+                                "y": 50.8
+                            },
+                            "uuid": "d4c59b4e-935e-40f3-aa56-684432b52671"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'Mechanical' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル H2 [MountingHole]",
+                            "pos": {
+                                "x": 76.2,
+                                "y": 50.8
+                            },
+                            "uuid": "d4c59b4e-935e-40f3-aa56-684432b52671"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'Resistor_SMD' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル R3 [R]",
+                            "pos": {
+                                "x": 95.25,
+                                "y": 60.96
+                            },
+                            "uuid": "d08312bd-f4e0-4af2-ab1a-723c161c6827"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'Device' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル R3 [R]",
+                            "pos": {
+                                "x": 95.25,
+                                "y": 60.96
+                            },
+                            "uuid": "d08312bd-f4e0-4af2-ab1a-723c161c6827"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'power' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル #FLG01 [PWR_FLAG]",
+                            "pos": {
+                                "x": 96.52,
+                                "y": 72.39
+                            },
+                            "uuid": "a7f4d2a9-7ec9-58d4-b955-f736cea0f7b2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'power' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル #FLG02 [PWR_FLAG]",
+                            "pos": {
+                                "x": 96.52,
+                                "y": 86.36
+                            },
+                            "uuid": "ff56d6e6-6fd3-503e-a013-a490aed945fc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'LED_SMD' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル D3 [LED]",
+                            "pos": {
+                                "x": 104.14,
+                                "y": 67.31
+                            },
+                            "uuid": "32eb3c61-7bca-495e-a418-f76f72f54d40"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'Device' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル D3 [LED]",
+                            "pos": {
+                                "x": 104.14,
+                                "y": 67.31
+                            },
+                            "uuid": "32eb3c61-7bca-495e-a418-f76f72f54d40"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'power' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル #PWR04 [GND]",
+                            "pos": {
+                                "x": 104.14,
+                                "y": 72.39
+                            },
+                            "uuid": "344db413-be9a-591b-8390-914a8a3f48cf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'Fuse' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル F1 [Polyfuse]",
+                            "pos": {
+                                "x": 107.95,
+                                "y": 53.34
+                            },
+                            "uuid": "ead09412-452f-4ef2-ae75-fa152950a094"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'Device' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル F1 [Polyfuse]",
+                            "pos": {
+                                "x": 107.95,
+                                "y": 53.34
+                            },
+                            "uuid": "ead09412-452f-4ef2-ae75-fa152950a094"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'Capacitor_SMD' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル C3 [C]",
+                            "pos": {
+                                "x": 111.76,
+                                "y": 115.57
+                            },
+                            "uuid": "1f967f5d-b92e-4e99-8804-958e71d42bf3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'Device' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル C3 [C]",
+                            "pos": {
+                                "x": 111.76,
+                                "y": 115.57
+                            },
+                            "uuid": "1f967f5d-b92e-4e99-8804-958e71d42bf3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'power' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル #PWR07 [GND]",
+                            "pos": {
+                                "x": 111.76,
+                                "y": 120.65
+                            },
+                            "uuid": "149d9c3c-3a32-5c67-a124-1afedca67f6b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'power' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル #PWR12 [GND]",
+                            "pos": {
+                                "x": 114.3,
+                                "y": 76.2
+                            },
+                            "uuid": "ffec6c0a-a77a-42ed-8ec5-beb0ee5990a0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'Diode_SMD' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル D1 [D_TVS]",
+                            "pos": {
+                                "x": 119.38,
+                                "y": 59.69
+                            },
+                            "uuid": "7098e30e-4e54-4c41-80b8-8d1b451511e5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'Device' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル D1 [D_TVS]",
+                            "pos": {
+                                "x": 119.38,
+                                "y": 59.69
+                            },
+                            "uuid": "7098e30e-4e54-4c41-80b8-8d1b451511e5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'power' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル #PWR13 [GND]",
+                            "pos": {
+                                "x": 119.38,
+                                "y": 66.04
+                            },
+                            "uuid": "70041ee3-259b-4136-b993-be64e7c08c31"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'Capacitor_THT' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル C2 [C_Polarized]",
+                            "pos": {
+                                "x": 124.46,
+                                "y": 115.57
+                            },
+                            "uuid": "4e313d41-439f-4bb5-b1cd-6b14c9daf0ba"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'Device' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル C2 [C_Polarized]",
+                            "pos": {
+                                "x": 124.46,
+                                "y": 115.57
+                            },
+                            "uuid": "4e313d41-439f-4bb5-b1cd-6b14c9daf0ba"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'power' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル #PWR06 [GND]",
+                            "pos": {
+                                "x": 124.46,
+                                "y": 120.65
+                            },
+                            "uuid": "2b94aeea-30d6-5320-9a36-3db2d1ff6a94"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'Capacitor_THT' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル C1 [C_Polarized]",
+                            "pos": {
+                                "x": 134.62,
+                                "y": 59.69
+                            },
+                            "uuid": "2e543442-c97d-40d7-bdc0-2fb575c85f11"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'Device' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル C1 [C_Polarized]",
+                            "pos": {
+                                "x": 134.62,
+                                "y": 59.69
+                            },
+                            "uuid": "2e543442-c97d-40d7-bdc0-2fb575c85f11"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'power' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル #PWR02 [GND]",
+                            "pos": {
+                                "x": 134.62,
+                                "y": 64.77
+                            },
+                            "uuid": "f770603c-9344-5e2b-91e6-73961bec8576"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'power' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル #PWR05 [GND]",
+                            "pos": {
+                                "x": 142.24,
+                                "y": 114.3
+                            },
+                            "uuid": "4953a9c6-6b2c-5f6e-9535-42a194636aee"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'Connector_JST' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル J3 [Conn_01x02]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 109.22
+                            },
+                            "uuid": "f107c06f-0403-4b67-9dbd-42dbf447e036"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'Connector_Generic' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル J3 [Conn_01x02]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 109.22
+                            },
+                            "uuid": "f107c06f-0403-4b67-9dbd-42dbf447e036"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'power' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル #PWR01 [GND]",
+                            "pos": {
+                                "x": 152.4,
+                                "y": 58.42
+                            },
+                            "uuid": "761c4893-29b8-51fc-b9eb-b6b8d460bda8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'Connector' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル J2 [Screw_Terminal_01x02]",
+                            "pos": {
+                                "x": 160.02,
+                                "y": 53.34
+                            },
+                            "uuid": "4a295274-247b-48ac-9843-a41010322328"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'Resistor_SMD' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル R1 [R]",
+                            "pos": {
+                                "x": 203.2,
+                                "y": 57.15
+                            },
+                            "uuid": "5ef19ad9-e25f-4d01-be5d-e32f8196dfff"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'Device' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル R1 [R]",
+                            "pos": {
+                                "x": 203.2,
+                                "y": 57.15
+                            },
+                            "uuid": "5ef19ad9-e25f-4d01-be5d-e32f8196dfff"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'power' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル #PWR08 [GND]",
+                            "pos": {
+                                "x": 203.2,
+                                "y": 63.5
+                            },
+                            "uuid": "7b007764-90c9-52ed-8b33-47c5ff1cc526"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはフットプリント ライブラリ 'Resistor_SMD' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル R2 [R]",
+                            "pos": {
+                                "x": 213.36,
+                                "y": 59.69
+                            },
+                            "uuid": "009582e6-f6a5-432c-9ef1-05ab069c6417"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'Device' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル R2 [R]",
+                            "pos": {
+                                "x": 213.36,
+                                "y": 59.69
+                            },
+                            "uuid": "009582e6-f6a5-432c-9ef1-05ab069c6417"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "現在の構成にはシンボル ライブラリ 'power' が含まれていません",
+                    "items": [
+                        {
+                            "description": "シンボル #PWR09 [GND]",
+                            "pos": {
+                                "x": 213.36,
+                                "y": 66.04
+                            },
+                            "uuid": "e4bf0715-14db-5810-92fa-a5bf68cb24d7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
         }
     ],
     "source": "usbc-power-split.kicad_sch"

@@ -1,8 +1,8 @@
 (export
 	(version "E")
 	(design
-		(source "/workspace/kicad-mcp-eval/design/usbc-power-split/usbc-power-split.kicad_sch")
-		(date "2026-12-03T13:13:13")
+		(source "C:\\repos\\usbc-power-split-board\\usbc-power-split.kicad_sch")
+		(date "2026-12-04T20:01:24")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -330,8 +330,8 @@
 			)
 			(libsource
 				(lib "Device")
-				(part "D_Zener")
-				(description "Zener diode")
+				(part "D_TVS")
+				(description "Bidirectional transient-voltage-suppression diode")
 			)
 			(property
 				(name "LCSC")
@@ -359,7 +359,7 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "diode")
+				(value "diode TVS thyrector")
 			)
 			(property
 				(name "ki_fp_filters")
@@ -370,84 +370,6 @@
 				(tstamps "/")
 			)
 			(tstamps "7098e30e-4e54-4c41-80b8-8d1b451511e5")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "D2")
-			(value "SS34")
-			(footprint "Diode_SMD:D_SMA")
-			(datasheet "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586172667489079296")
-			(description "-55℃~+125℃ 3A 40V 500uA@40V 550mV@3A Independent SMA(DO-214AC) Schottky Diodes ROHS")
-			(fields
-				(field
-					(name "LCSC") "C8678")
-				(field
-					(name "MPN") "SS34")
-				(field
-					(name "Manufacturer") "MDD Microdiode Semiconductor")
-				(field
-					(name "JLC Class") "Basic")
-				(field
-					(name "Footprint") "Diode_SMD:D_SMA")
-				(field
-					(name "Datasheet") "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586172667489079296")
-				(field
-					(name "Description") "-55℃~+125℃ 3A 40V 500uA@40V 550mV@3A Independent SMA(DO-214AC) Schottky Diodes ROHS")
-			)
-			(libsource
-				(lib "Device")
-				(part "D_Schottky")
-				(description "Schottky diode")
-			)
-			(property
-				(name "LCSC")
-				(value "C8678")
-			)
-			(property
-				(name "MPN")
-				(value "SS34")
-			)
-			(property
-				(name "Manufacturer")
-				(value "MDD Microdiode Semiconductor")
-			)
-			(property
-				(name "JLC Class")
-				(value "Basic")
-			)
-			(property
-				(name "Sheetname")
-				(value "usbc-power-split")
-			)
-			(property
-				(name "Sheetfile")
-				(value "usbc-power-split.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "diode Schottky")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "TO-???* *_Diode_* *SingleDiode* D_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "a3de6a3f-f21e-411f-b872-2bbb33eacdc0")
 			(units
 				(unit
 					(name "A")
@@ -548,15 +470,15 @@
 		)
 		(comp
 			(ref "F1")
-			(value "1812L300/16GR")
+			(value "1812L350/16GR")
 			(footprint "Fuse:Fuse_1812_4532Metric")
-			(datasheet "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2403012040_LUTE-1812L300-16GR_C18198349.pdf")
-			(description "-40℃~+85℃ 1.4W 1.5mm 10mΩ 16V 3.41mm 3A 4.73mm 40A 4s 50mΩ 5A 1812 Resettable Fuses ROHS")
+			(datasheet "https://www.lcsc.com/product-detail/C7542974.html")
+			(description "PTC resettable fuse 1812, Ihold 3.5A, Itrip 6A, Vmax 16V")
 			(fields
 				(field
-					(name "LCSC") "C18198349")
+					(name "LCSC") "C7542974")
 				(field
-					(name "MPN") "1812L300/16GR")
+					(name "MPN") "1812L350/16GR")
 				(field
 					(name "Manufacturer") "LUTE")
 				(field
@@ -564,9 +486,9 @@
 				(field
 					(name "Footprint") "Fuse:Fuse_1812_4532Metric")
 				(field
-					(name "Datasheet") "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2403012040_LUTE-1812L300-16GR_C18198349.pdf")
+					(name "Datasheet") "https://www.lcsc.com/product-detail/C7542974.html")
 				(field
-					(name "Description") "-40℃~+85℃ 1.4W 1.5mm 10mΩ 16V 3.41mm 3A 4.73mm 40A 4s 50mΩ 5A 1812 Resettable Fuses ROHS")
+					(name "Description") "PTC resettable fuse 1812, Ihold 3.5A, Itrip 6A, Vmax 16V")
 			)
 			(libsource
 				(lib "Device")
@@ -575,11 +497,11 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C18198349")
+				(value "C7542974")
 			)
 			(property
 				(name "MPN")
-				(value "1812L300/16GR")
+				(value "1812L350/16GR")
 			)
 			(property
 				(name "Manufacturer")
@@ -1223,21 +1145,15 @@
 			(lib_id "")
 			(members
 				(member
-					(uuid "/a4775f7d-68c0-5a16-9a94-fb10369b03b7")
+					(uuid "/32ab533f-9ef3-50b4-8786-86c4b95e930b")
 				)
 				(member
 					(uuid "/93acb6a7-cf4d-5a43-b12d-6335b81f0f85")
 				)
 				(member
-					(uuid "/32ab533f-9ef3-50b4-8786-86c4b95e930b")
+					(uuid "/a4775f7d-68c0-5a16-9a94-fb10369b03b7")
 				)
 			)
-		)
-		(group
-			(name "copper:block:J2")
-			(uuid "/a4775f7d-68c0-5a16-9a94-fb10369b03b7")
-			(lib_id "")
-			(members)
 		)
 		(group
 			(name "copper:block:J3")
@@ -1248,6 +1164,12 @@
 		(group
 			(name "copper:block:_misc")
 			(uuid "/93acb6a7-cf4d-5a43-b12d-6335b81f0f85")
+			(lib_id "")
+			(members)
+		)
+		(group
+			(name "copper:block:J2")
+			(uuid "/a4775f7d-68c0-5a16-9a94-fb10369b03b7")
 			(lib_id "")
 			(members)
 		)
@@ -1392,8 +1314,8 @@
 		)
 		(libpart
 			(lib "Device")
-			(part "D_Schottky")
-			(description "Schottky diode")
+			(part "D_TVS")
+			(description "Bidirectional transient-voltage-suppression diode")
 			(footprints
 				(fp "TO-???*")
 				(fp "*_Diode_*")
@@ -1404,7 +1326,7 @@
 				(field
 					(name "Reference") "D")
 				(field
-					(name "Value") "D_Schottky")
+					(name "Value") "D_TVS")
 				(field
 					(name "Footprint")
 				)
@@ -1412,54 +1334,17 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Schottky diode")
+					(name "Description") "Bidirectional transient-voltage-suppression diode")
 			)
 			(pins
 				(pin
 					(num "1")
-					(name "K")
+					(name "A1")
 					(type "passive")
 				)
 				(pin
 					(num "2")
-					(name "A")
-					(type "passive")
-				)
-			)
-		)
-		(libpart
-			(lib "Device")
-			(part "D_Zener")
-			(description "Zener diode")
-			(footprints
-				(fp "TO-???*")
-				(fp "*_Diode_*")
-				(fp "*SingleDiode*")
-				(fp "D_*")
-			)
-			(fields
-				(field
-					(name "Reference") "D")
-				(field
-					(name "Value") "D_Zener")
-				(field
-					(name "Footprint")
-				)
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Zener diode")
-			)
-			(pins
-				(pin
-					(num "1")
-					(name "K")
-					(type "passive")
-				)
-				(pin
-					(num "2")
-					(name "A")
+					(name "A2")
 					(type "passive")
 				)
 			)
@@ -1661,22 +1546,6 @@
 	)
 	(libraries
 		(library
-			(logical "Connector")
-			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
-		)
-		(library
-			(logical "Connector_Generic")
-			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
-		)
-		(library
-			(logical "Device")
-			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
-		)
-		(library
-			(logical "Mechanical")
-			(uri "${KICAD10_SYMBOL_DIR}/Mechanical.kicad_sym")
-		)
-		(library
 			(logical "copper-lcsc")
 			(uri "${KIPRJMOD}/libs/copper-lcsc.kicad_sym")
 		)
@@ -1684,8 +1553,13 @@
 	(nets
 		(net
 			(code "1")
-			(name "5V_ESP")
+			(name "5V_SERVO")
 			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
 			(node
 				(ref "C2")
 				(pin "1")
@@ -1697,37 +1571,9 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "D2")
-				(pin "1")
-				(pinfunction "K_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "J3")
-				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "2")
-			(name "5V_SERVO")
-			(class "Default")
-			(node
-				(ref "C1")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "D1")
 				(pin "1")
-				(pinfunction "K_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "D2")
-				(pin "2")
-				(pinfunction "A_2")
+				(pinfunction "A1_1")
 				(pintype "passive")
 			)
 			(node
@@ -1742,13 +1588,19 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
 				(ref "R3")
 				(pin "1")
 				(pintype "passive")
 			)
 		)
 		(net
-			(code "3")
+			(code "2")
 			(name "CC1")
 			(class "Default")
 			(node
@@ -1764,7 +1616,7 @@
 			)
 		)
 		(net
-			(code "4")
+			(code "3")
 			(name "CC2")
 			(class "Default")
 			(node
@@ -1780,7 +1632,7 @@
 			)
 		)
 		(net
-			(code "5")
+			(code "4")
 			(name "GND")
 			(class "Power")
 			(node
@@ -1801,7 +1653,7 @@
 			(node
 				(ref "D1")
 				(pin "2")
-				(pinfunction "A_2")
+				(pinfunction "A2_2")
 				(pintype "passive")
 			)
 			(node
@@ -1852,7 +1704,7 @@
 			)
 		)
 		(net
-			(code "6")
+			(code "5")
 			(name "LED_A")
 			(class "Default")
 			(node
@@ -1868,7 +1720,7 @@
 			)
 		)
 		(net
-			(code "7")
+			(code "6")
 			(name "VBUS_RAW")
 			(class "Power")
 			(node

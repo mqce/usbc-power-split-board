@@ -7,16 +7,24 @@ VBUS A9/B9, GND A12/B12, CC1 A5, CC2 B5, shell legs pin 7. Front flush with
 the left board edge. J2 and J3 both face the right edge (wire/plug entry on
 the same side), pin 1 = +5V, pin 2 = GND, silk '+' only next to the +5V pin.
 
-Chain: USB-C (J1, CC1/CC2 5.1k each) -> F1 PTC 3A hold (1812) -> 5V_SERVO node
+Chain: USB-C (J1, CC1/CC2 5.1k each) -> F1 PTC 3.5A hold (1812L350/16GR, C7542974) -> 5V_SERVO node
   - D1 SMAJ5.0A TVS (5V_SERVO -> GND)
   - C1 470uF/10V THT radial CP_Radial_D6.3mm_P2.50mm (DNP, hand-solder) -> J2
   - R3 10k + D3 LED (dim power indicator)
-  - D2 SS34 (anode 5V_SERVO, cathode 5V_ESP) -> C2 100uF/16V THT radial
-      (same D6.3 P2.50 footprint, DNP, hand-solder; a 470uF 10V 6.3mm also fits)
-      + C3 10uF 0805 SMD -> J3 JST XH 2P
+  - C2 100uF/16V THT radial (same D6.3 P2.50, DNP, hand-solder) + C3 10uF 0805 -> J3 JST XH 2P
+    (no SS34: servo and ESP share 5V_SERVO directly)
 5V only (no PD). Load: 4 servos, max 2 moving, ~2.1 A servo + 0.5 A ESP worst case.
+
+Operational rule: power the ESP from J3 only — do not also plug the ESP board USB
+(or any other 5V source) while J3 is connected.
 
 C1 and C2 are marked DNP / excluded from the JLCPCB BOM and CPL; they stay in
 the schematic and netlist. Hisashi will hand-solder them later. J1 is assembled.
+
+v1 capacitor decision (DNP / hand-solder):
+- C1 stays 470uF/10V (C4747954) for servo bulk. Prefer a 16V φ6.3 part
+  (220–330uF) at hand-solder time if TVS-clamp margin is a concern.
+- C2 stays 100uF/16V (C37308). Optionally raise to 220uF/16V or 470uF/10V
+  after hot-plug waveform checks; same D6.3 P2.50 footprint.
 
 Files: intended_netlist.json, verify/, images/, copper-out/fab/, scripts/layout.py.

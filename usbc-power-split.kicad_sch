@@ -707,7 +707,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D_Schottky"
+		(symbol "Device:D_TVS"
 			(pin_numbers
 				(hide yes)
 			)
@@ -730,7 +730,7 @@
 					)
 				)
 			)
-			(property "Value" "D_Schottky"
+			(property "Value" "D_TVS"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -762,7 +762,7 @@
 					)
 				)
 			)
-			(property "Description" "Schottky diode"
+			(property "Description" "Bidirectional transient-voltage-suppression diode"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -773,7 +773,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "diode Schottky"
+			(property "ki_keywords" "diode TVS thyrector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -795,10 +795,10 @@
 					)
 				)
 			)
-			(symbol "D_Schottky_0_1"
+			(symbol "D_TVS_0_1"
 				(polyline
 					(pts
-						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -810,7 +810,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -833,11 +833,11 @@
 					)
 				)
 			)
-			(symbol "D_Schottky_1_1"
+			(symbol "D_TVS_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
-					(name "K"
+					(name "A1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -855,173 +855,7 @@
 				(pin passive line
 					(at 3.81 0 180)
 					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:D_Zener"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_Zener"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Zener diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_Zener_0_1"
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Zener_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
+					(name "A2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2227,22 +2061,10 @@
 		(uuid "a7604372-a8d7-556b-ab9d-3a7bfd2bb141")
 	)
 	(junction
-		(at 124.46 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4627f1ca-4e6c-5572-9e17-fd93e559c7e8")
-	)
-	(junction
 		(at 119.38 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4b319e41-0ff0-5091-802d-cc985c5d95b1")
-	)
-	(junction
-		(at 111.76 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "63e6e651-b10d-53d5-88a8-679de30b87db")
 	)
 	(junction
 		(at 134.62 53.34)
@@ -2300,16 +2122,6 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 109.22) (xy 111.76 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a167e9e-6dcb-5731-b636-dc83451ce1e2")
-	)
-	(wire
-		(pts
 			(xy 104.14 60.96) (xy 104.14 63.5)
 		)
 		(stroke
@@ -2330,16 +2142,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 109.22) (xy 124.46 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e23ed0d-0f8b-5952-a0b0-c2ebe0229cdd")
-	)
-	(wire
-		(pts
 			(xy 119.38 53.34) (xy 119.38 55.88)
 		)
 		(stroke
@@ -2357,6 +2159,16 @@
 			(type default)
 		)
 		(uuid "53d0b86b-60f3-491e-b07d-eb7554f2835e")
+	)
+	(wire
+		(pts
+			(xy 119.38 63.5) (xy 119.38 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "596965e4-89a7-4950-b457-fb87827a9b84")
 	)
 	(wire
 		(pts
@@ -2400,16 +2212,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 109.22) (xy 96.52 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6bf3ddb3-fa51-5dc4-8dcd-e646d0d7d404")
-	)
-	(wire
-		(pts
 			(xy 111.76 53.34) (xy 119.38 53.34)
 		)
 		(stroke
@@ -2450,6 +2252,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 109.22) (xy 142.24 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7aa5cc10-9cf1-402b-9551-44b431b71dea")
+	)
+	(wire
+		(pts
 			(xy 90.17 60.96) (xy 91.44 60.96)
 		)
 		(stroke
@@ -2480,6 +2292,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 111.76) (xy 111.76 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b34101d-7509-42bd-9a4f-783d35760b7f")
+	)
+	(wire
+		(pts
 			(xy 134.62 53.34) (xy 134.62 55.88)
 		)
 		(stroke
@@ -2490,6 +2312,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 111.76) (xy 124.46 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ec910c1-e441-4a80-a6b5-e6595a4841ca")
+	)
+	(wire
+		(pts
 			(xy 90.17 55.88) (xy 90.17 60.96)
 		)
 		(stroke
@@ -2497,16 +2329,6 @@
 			(type default)
 		)
 		(uuid "968aaf40-5973-5cd3-8211-53182874bcb9")
-	)
-	(wire
-		(pts
-			(xy 119.38 63.5) (xy 119.38 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96b206cc-bbbc-5a13-9cde-ea2b932a0c72")
 	)
 	(wire
 		(pts
@@ -2570,16 +2392,6 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 109.22) (xy 124.46 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1fa164e-fa27-56ab-abf9-161013d305be")
-	)
-	(wire
-		(pts
 			(xy 86.36 83.82) (xy 68.58 83.82)
 		)
 		(stroke
@@ -2597,16 +2409,6 @@
 			(type default)
 		)
 		(uuid "cd5bd89d-8178-59f6-a7bc-50da2221987a")
-	)
-	(wire
-		(pts
-			(xy 124.46 109.22) (xy 144.78 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d10c06a5-de2c-5840-b27a-42301bc575d0")
 	)
 	(wire
 		(pts
@@ -2650,16 +2452,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 109.22) (xy 111.76 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee5b29bb-e9e3-5a46-87ed-d53d6a5daef7")
-	)
-	(wire
-		(pts
 			(xy 124.46 119.38) (xy 124.46 120.65)
 		)
 		(stroke
@@ -2688,15 +2480,29 @@
 		)
 		(uuid "f9fb2d6f-b455-52e2-94c3-ba55e12fc67c")
 	)
-	(wire
-		(pts
-			(xy 111.76 109.22) (xy 113.03 109.22)
+	(global_label "5V_SERVO"
+		(shape bidirectional)
+		(at 142.24 109.22 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
 		)
-		(stroke
-			(width 0)
-			(type default)
+		(uuid "08322a68-72ec-43fa-91ee-2d3f792fae3c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
 		)
-		(uuid "fdc796b9-9a54-5474-aa82-018fd102990e")
 	)
 	(global_label "5V_SERVO"
 		(shape bidirectional)
@@ -2842,30 +2648,6 @@
 			)
 		)
 	)
-	(global_label "5V_SERVO"
-		(shape bidirectional)
-		(at 93.98 109.22 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "55bb0a28-def7-4ce7-a7af-dc3df0aeb149")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 93.98 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "CC1"
 		(shape bidirectional)
 		(at 83.82 76.2 180)
@@ -2887,6 +2669,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "5V_SERVO"
+		(shape bidirectional)
+		(at 111.76 109.22 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6a34075d-b478-43f7-bfac-dd1c28a0c474")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 111.76 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -2914,9 +2720,9 @@
 			)
 		)
 	)
-	(global_label "5V_ESP"
+	(global_label "5V_SERVO"
 		(shape bidirectional)
-		(at 113.03 109.22 0)
+		(at 124.46 109.22 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2924,9 +2730,9 @@
 			)
 			(justify left)
 		)
-		(uuid "85f0f35e-3256-421a-8c48-c940d28143dd")
+		(uuid "b030f455-ab38-44de-ae50-9ae7bfc1afdc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.03 109.22 0)
+			(at 124.46 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4264,7 +4070,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 119.38 64.77 0)
+		(at 119.38 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4273,9 +4079,9 @@
 		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "63d0f538-30a8-5aaa-b5a1-07ae3debccb3")
-		(property "Reference" "#PWR03"
-			(at 119.38 64.77 0)
+		(uuid "70041ee3-259b-4136-b993-be64e7c08c31")
+		(property "Reference" "#PWR13"
+			(at 119.38 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4286,7 +4092,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 119.38 68.707 0)
+			(at 119.38 69.977 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4296,7 +4102,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.38 64.77 0)
+			(at 119.38 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4307,7 +4113,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 64.77 0)
+			(at 119.38 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4318,7 +4124,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 119.38 64.77 0)
+			(at 119.38 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4329,19 +4135,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "6af0df20-c93c-53f6-a5e7-284e9ab47e2d")
+			(uuid "98588136-e451-4a0a-808f-76f4b20f4681")
 		)
 		(instances
 			(project "usbc-power-split"
 				(path "/df7266eb-a56a-4a9f-9afa-60999ce1c1c0"
-					(reference "#PWR03")
+					(reference "#PWR13")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Zener")
+		(lib_id "Device:D_TVS")
 		(at 119.38 59.69 270)
 		(unit 1)
 		(body_style 1)
@@ -4353,7 +4159,7 @@
 		(fields_autoplaced yes)
 		(uuid "7098e30e-4e54-4c41-80b8-8d1b451511e5")
 		(property "Reference" "D1"
-			(at 122.85 58.74 90)
+			(at 122.6566 58.7502 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4363,7 +4169,7 @@
 			)
 		)
 		(property "Value" "SMAJ5.0A"
-			(at 125.892 60.64 90)
+			(at 125.6792 60.6298 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4450,10 +4256,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "ede9b3af-907d-4e5c-9bd9-8d9a565f1bb4")
+			(uuid "a901429e-c0f4-4365-b142-27e16bdbf3eb")
 		)
 		(pin "2"
-			(uuid "aa8b6c74-6796-4417-a6f4-0068527f85c4")
+			(uuid "a45007fe-ee74-4b54-b058-9da5a6990deb")
 		)
 		(instances
 			(project "usbc-power-split"
@@ -4693,130 +4499,6 @@
 			(project "usbc-power-split"
 				(path "/df7266eb-a56a-4a9f-9afa-60999ce1c1c0"
 					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Schottky")
-		(at 100.33 109.22 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a3de6a3f-f21e-411f-b872-2bbb33eacdc0")
-		(property "Reference" "D2"
-			(at 97.811 106.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SS34"
-			(at 102.348 106.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 100.33 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586172667489079296"
-			(at 100.33 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-55℃~+125℃ 3A 40V 500uA@40V 550mV@3A Independent SMA(DO-214AC) Schottky Diodes ROHS"
-			(at 100.33 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C8678"
-			(at 100.33 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SS34"
-			(at 100.33 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "MDD Microdiode Semiconductor"
-			(at 100.33 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC Class" "Basic"
-			(at 100.33 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "673613b2-a9ea-4ac8-a191-b77d3b02fc91")
-		)
-		(pin "2"
-			(uuid "fd2e5ba9-514f-474e-96af-224158ba5310")
-		)
-		(instances
-			(project "usbc-power-split"
-				(path "/df7266eb-a56a-4a9f-9afa-60999ce1c1c0"
-					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -5417,7 +5099,7 @@
 		(fields_autoplaced yes)
 		(uuid "ead09412-452f-4ef2-ae75-fa152950a094")
 		(property "Reference" "F1"
-			(at 99.824 50.616 90)
+			(at 107.95 50.6222 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5426,8 +5108,8 @@
 				)
 			)
 		)
-		(property "Value" "1812L300/16GR"
-			(at 109.555 50.616 90)
+		(property "Value" "1812L350/16GR"
+			(at 107.95 56.261 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5447,7 +5129,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2403012040_LUTE-1812L300-16GR_C18198349.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C7542974.html"
 			(at 107.95 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -5458,7 +5140,7 @@
 				)
 			)
 		)
-		(property "Description" "-40℃~+85℃ 1.4W 1.5mm 10mΩ 16V 3.41mm 3A 4.73mm 40A 4s 50mΩ 5A 1812 Resettable Fuses ROHS"
+		(property "Description" "PTC resettable fuse 1812, Ihold 3.5A, Itrip 6A, Vmax 16V"
 			(at 107.95 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -5469,7 +5151,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C18198349"
+		(property "LCSC" "C7542974"
 			(at 107.95 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -5480,7 +5162,7 @@
 				)
 			)
 		)
-		(property "MPN" "1812L300/16GR"
+		(property "MPN" "1812L350/16GR"
 			(at 107.95 53.34 90)
 			(hide yes)
 			(show_name no)
