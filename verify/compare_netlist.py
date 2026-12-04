@@ -1,9 +1,10 @@
 """Pin-for-pin compare: intended_netlist.json vs kicad-cli exported netlist (kicadsexpr)."""
 import json, re, sys
 from collections import defaultdict
-B='/workspace/kicad-mcp-eval/design/usbc-power-split/'
-txt=open(sys.argv[1] if len(sys.argv)>1 else B+'verify/netlist.net').read()
-intended={k:v for k,v in json.load(open(B+'intended_netlist.json')).items() if not k.startswith('_')}
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent
+txt = open(sys.argv[1] if len(sys.argv) > 1 else ROOT / 'verify/netlist.net').read()
+intended = {k: v for k, v in json.load(open(ROOT / 'intended_netlist.json')).items() if not k.startswith('_')}
 def parse(t):
     toks=re.findall(r'\(|\)|"(?:[^"\\]|\\.)*"|[^\s()]+',t); st=[[]]
     for k in toks:

@@ -2,10 +2,15 @@
 Board origin (100, 100). USB-C flush on the left edge.
 J2 (KF301) and J3 (XH) both rot 90, plug/wire entry on the right edge.
 C1/C2: THT radial CP_Radial_D6.3mm_P2.50mm (hand-solder, DNP).
-usage: python3 layout.py  -> /workspace/ops_layout.json and /workspace/zones.json
+usage: python3 scripts/layout.py  -> scripts/ops_layout.json and scripts/zones.json
+
+Historical Copper helper used to generate placement/zone ops.
+Do not re-run blindly: board height later grew from 21.5 mm to 24.3 mm (M2 holes).
 """
 import json, re
 from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
 
 W, H = 34.0, 21.5
 OX, OY = 100.0, 100.0  # board origin
@@ -86,7 +91,7 @@ tx = [
 ]
 
 # Collect uuids of existing gr_text so pcb_edit can delete them first
-pcb = Path("/workspace/kicad-mcp-eval/design/usbc-power-split/usbc-power-split.kicad_pcb").read_text()
+pcb = (ROOT / "usbc-power-split.kicad_pcb").read_text()
 text_uuids = re.findall(
     r'\(gr_text\s+"[^"]+"[\s\S]*?\(uuid\s+"([0-9a-f-]+)"\)',
     pcb,
@@ -100,7 +105,7 @@ call = [
     ["pcb_edit", {"render": False, "ops": del_ops + ops + t + v + tx}],
     ["pcb_pour", {"net": "GND", "pad_connection": "solid", "clearance": 0.3, "render": False}],
 ]
-json.dump(call, open("/workspace/ops_layout.json", "w"))
+json.dump(call, open(ROOT / "scripts/ops_layout.json", "w"))
 
 # --- power zones (single polygons, no self-intersection) ---
 # VBUS_RAW: C-shape from the two USB VBUS pads (y=108.35 and 113.15, x=107.574) to F1 pin1 (x=112.26)
@@ -142,5 +147,5 @@ Z = [
         ],
     },
 ]
-json.dump(Z, open("/workspace/zones.json", "w"), indent=2)
+json.dump(Z, open(ROOT / "scripts/zones.json", "w"), indent=2)
 print(f"board {W} x {H} mm, {len(parts)} parts, {len(t)} tracks, {len(v)} vias, {len(tx)} texts, {len(text_uuids)} old texts to delete")

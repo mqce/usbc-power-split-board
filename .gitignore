@@ -1,6 +1,12 @@
-copper-out/
-.copper/
-*.lck
+# KiCad local / generated
 *-backups/
+*.kicad_prl
+*.lck
 fp-info-cache
 ~*
+
+# Copper / agent tooling (not needed to open the board)
+.copper/
+copper-out/
+log.jsonl
+verify/svg/
