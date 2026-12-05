@@ -2312,16 +2312,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 111.76) (xy 124.46 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ec910c1-e441-4a80-a6b5-e6595a4841ca")
-	)
-	(wire
-		(pts
 			(xy 90.17 55.88) (xy 90.17 60.96)
 		)
 		(stroke
@@ -2449,16 +2439,6 @@
 			(type default)
 		)
 		(uuid "e9512147-84d7-4325-9af3-3e504f81a9ef")
-	)
-	(wire
-		(pts
-			(xy 124.46 119.38) (xy 124.46 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2dbb6cc-0fce-5604-b7b4-444cfdd42185")
 	)
 	(wire
 		(pts
@@ -2717,30 +2697,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "5V_SERVO"
-		(shape bidirectional)
-		(at 124.46 109.22 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b030f455-ab38-44de-ae50-9ae7bfc1afdc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 124.46 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -3187,84 +3143,6 @@
 			(project "usbc-power-split"
 				(path "/df7266eb-a56a-4a9f-9afa-60999ce1c1c0"
 					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 124.46 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2b94aeea-30d6-5320-9a36-3db2d1ff6a94")
-		(property "Reference" "#PWR06"
-			(at 124.46 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 124.46 124.587 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 124.46 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 124.46 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3c506a6d-4bbe-5cc0-95ee-fb55f3790ed5")
-		)
-		(instances
-			(project "usbc-power-split"
-				(path "/df7266eb-a56a-4a9f-9afa-60999ce1c1c0"
-					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -3815,130 +3693,6 @@
 			(project "usbc-power-split"
 				(path "/df7266eb-a56a-4a9f-9afa-60999ce1c1c0"
 					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 124.46 115.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "4e313d41-439f-4bb5-b1cd-6b14c9daf0ba")
-		(property "Reference" "C2"
-			(at 128.946 113.731 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100uF 16V"
-			(at 132.724 115.631 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
-			(at 124.46 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Honor-Elec-RVT1C101M0605_C37308.pdf"
-			(at 124.46 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "THT radial D6.3 P2.50, hand-solder, DNP (not assembled by JLC); 470uF 10V 6.3mm also fits"
-			(at 124.46 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C37308"
-			(at 124.46 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RVT1C101M0605"
-			(at 124.46 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Honor Elec"
-			(at 124.46 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC Class" "Extended"
-			(at 124.46 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d9030127-b390-4cdb-9cac-5d19378b0829")
-		)
-		(pin "2"
-			(uuid "b9209f76-a64b-4a13-8840-8aef82886f78")
-		)
-		(instances
-			(project "usbc-power-split"
-				(path "/df7266eb-a56a-4a9f-9afa-60999ce1c1c0"
-					(reference "C2")
 					(unit 1)
 				)
 			)

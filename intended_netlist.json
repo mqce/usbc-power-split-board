@@ -1,5 +1,5 @@
 {
- "_note": "usbc-power-split: USB-C 5V -> PTC 1812L350/16GR (C7542974) -> TVS -> shared 5V (servo KF301 + ESP XH2). No SS34: ESP must be powered only from J3 (no USB simultaneous). J1 is SHOU HAN TYPE-C 6P C456012 (EasyEDA footprint): A9/B9=VBUS, A12/B12=GND, A5=CC1, B5=CC2, pin 7=EH shell x4. D1 TVS 1=K(cathode, to +5V) 2=A(GND); D3 LED 1=K 2=A; C1,C2 polarized 1=+ 2=- THT DNP; J2 KF301 1=5V 2=GND; J3 XH 1=5V 2=GND.",
+ "_note": "usbc-power-split: USB-C 5V -> PTC 1812L350/16GR (C7542974) -> TVS -> shared 5V (servo KF301 + ESP XH2). No SS34, no C2: ESP must be powered only from J3 (no USB simultaneous). J1 is SHOU HAN TYPE-C 6P C456012 (EasyEDA footprint): A9/B9=VBUS, A12/B12=GND, A5=CC1, B5=CC2, pin 7=EH shell x4. D1 TVS 1=K(cathode, to +5V) 2=A(GND); D3 LED 1=K 2=A; C1 polarized 1=+ 2=- THT DNP; C3 10uF beside J3; J2 KF301 1=5V 2=GND; J3 XH 1=5V 2=GND.",
  "GND": [
   "J1.A12",
   "J1.B12",
@@ -8,7 +8,6 @@
   "R2.2",
   "D1.2",
   "C1.2",
-  "C2.2",
   "C3.2",
   "J2.2",
   "J3.2",
@@ -23,7 +22,6 @@
   "F1.2",
   "D1.1",
   "C1.1",
-  "C2.1",
   "C3.1",
   "J2.1",
   "J3.1",

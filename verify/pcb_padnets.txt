@@ -1,47 +1,40 @@
 C1 119.9 109.3 0 F.Cu
-    1 thru_hole roundrect @ 119.9 109.3 size 1.6 1.6 local 0.0 0.0 net 5V_SERVO drill ['0.8']
-    2 thru_hole circle @ 122.4 109.3 size 1.6 1.6 local 2.5 0.0 net GND drill ['0.8']
-C2 121.0 117.3 0 F.Cu
-    1 thru_hole roundrect @ 121.0 117.3 size 1.6 1.6 local 0.0 0.0 net 5V_ESP drill ['0.8']
-    2 thru_hole circle @ 123.5 117.3 size 1.6 1.6 local 2.5 0.0 net GND drill ['0.8']
-C3 111.8 117.3 0 F.Cu
-    1 smd roundrect @ 110.85 117.3 size 1.0 1.45 local -0.95 0.0 net 5V_ESP drill None
-    2 smd roundrect @ 112.75 117.3 size 1.0 1.45 local 0.95 0.0 net GND drill None
+    1 thru_hole @ 119.9 109.3 net 5V_SERVO
+    2 thru_hole @ 122.4 109.3 net GND
+C3 124.8 117.8 180 F.Cu
+    1 smd @ 125.75 117.8 net 5V_SERVO
+    2 smd @ 123.85 117.8 net GND
 D1 121.0 103.2 0 F.Cu
-    1 smd roundrect @ 119.0 103.2 size 2.5 1.8 local -2.0 0.0 net 5V_SERVO drill None
-    2 smd roundrect @ 123.0 103.2 size 2.5 1.8 local 2.0 0.0 net GND drill None
-D2 116.0 116.6 90.0 F.Cu
-    1 smd roundrect @ 116.0 118.6 size 2.5 1.8 local -2.0 0.0 net 5V_ESP drill None
-    2 smd roundrect @ 116.0 114.6 size 2.5 1.8 local 2.0 0.0 net 5V_SERVO drill None
-D3 116.3 102.8 -90.0 F.Cu
-    1 smd roundrect @ 116.3 102.013 size 0.875 0.95 local -0.7875 0.0 net GND drill None
-    2 smd roundrect @ 116.3 103.587 size 0.875 0.95 local 0.7875 0.0 net LED_A drill None
+    1 smd @ 119.0 103.2 net 5V_SERVO
+    2 smd @ 123.0 103.2 net GND
+D3 116.3 102.8 -90 F.Cu
+    1 smd @ 116.3 102.013 net GND
+    2 smd @ 116.3 103.588 net LED_A
 F1 114.4 110.75 0 F.Cu
-    1 smd roundrect @ 112.263 110.75 size 1.125 3.4 local -2.1375 0.0 net VBUS_RAW drill None
-    2 smd roundrect @ 116.538 110.75 size 1.125 3.4 local 2.1375 0.0 net 5V_SERVO drill None
-J1 104.63 110.75 -90.0 F.Cu
-    7 thru_hole oval @ 106.405 106.43 size 1.1 1.9 local -4.3199 -1.7751 net GND drill ['oval', '0.6', '1.3']
-    7 thru_hole oval @ 102.605 106.43 size 1.1 1.9 local -4.3199 2.025 net GND drill ['oval', '0.6', '1.3']
-    7 thru_hole oval @ 106.405 115.07 size 1.1 1.9 local 4.3199 -1.7751 net GND drill ['oval', '0.6', '1.3']
-    7 thru_hole oval @ 102.605 115.07 size 1.1 1.9 local 4.3199 2.025 net GND drill ['oval', '0.6', '1.3']
-    A5 smd rect @ 106.655 110.25 size 0.7 1.2 local -0.5 -2.025 net CC1 drill None
-    A9 smd rect @ 106.655 112.25 size 0.7 1.2 local 1.5 -2.025 net VBUS_RAW drill None
-    A12 smd rect @ 106.655 113.45 size 0.8 1.2 local 2.6999 -2.025 net GND drill None
-    B5 smd rect @ 106.655 111.25 size 0.7 1.2 local 0.5 -2.025 net CC2 drill None
-    B9 smd rect @ 106.655 109.25 size 0.7 1.2 local -1.5 -2.025 net VBUS_RAW drill None
-    B12 smd rect @ 106.655 108.05 size 0.8 1.2 local -2.6999 -2.025 net GND drill None
-J2 129.64 106.5 90.0 F.Cu
-    1 thru_hole circle @ 129.64 109.0 size 2.2 2.2 local -2.5 0.0 net 5V_SERVO drill ['1.4']
-    2 thru_hole circle @ 129.64 104.0 size 2.2 2.2 local 2.5 0.0 net GND drill ['1.4']
-J3 129.7 117.8 90.0 F.Cu
-    1 thru_hole roundrect @ 129.7 117.8 size 1.7 2.0 local 0.0 0.0 net 5V_ESP drill ['1']
-    2 thru_hole oval @ 129.7 115.3 size 1.7 2.0 local 2.5 0.0 net GND drill ['1']
+    1 smd @ 112.263 110.75 net VBUS_RAW
+    2 smd @ 116.538 110.75 net 5V_SERVO
+H1 103.0 101.6 0 NPTH
+H2 103.0 119.9 0 NPTH
+J1 104.63 110.75 -90 F.Cu
+    A5 @ 106.655 110.25 net CC1
+    A9 @ 106.655 112.25 net VBUS_RAW
+    A12 @ 106.655 113.45 net GND
+    B5 @ 106.655 111.25 net CC2
+    B9 @ 106.655 109.25 net VBUS_RAW
+    B12 @ 106.655 108.05 net GND
+    7 shell nets GND
+J2 129.64 106.5 90 F.Cu
+    1 thru_hole @ 129.64 109.0 net 5V_SERVO
+    2 thru_hole @ 129.64 104.0 net GND
+J3 129.7 117.8 90 F.Cu
+    1 thru_hole @ 129.7 117.8 net 5V_SERVO
+    2 thru_hole @ 129.7 115.3 net GND
 R1 109.4 107.5 0 F.Cu
-    1 smd roundrect @ 108.89 107.5 size 0.54 0.64 local -0.51 0.0 net CC1 drill None
-    2 smd roundrect @ 109.91 107.5 size 0.54 0.64 local 0.51 0.0 net GND drill None
+    1 smd @ 108.89 107.5 net CC1
+    2 smd @ 109.91 107.5 net GND
 R2 109.4 114.0 0 F.Cu
-    1 smd roundrect @ 108.89 114.0 size 0.54 0.64 local -0.51 0.0 net CC2 drill None
-    2 smd roundrect @ 109.91 114.0 size 0.54 0.64 local 0.51 0.0 net GND drill None
-R3 116.3 105.6 90.0 F.Cu
-    1 smd roundrect @ 116.3 106.11 size 0.54 0.64 local -0.51 0.0 net 5V_SERVO drill None
-    2 smd roundrect @ 116.3 105.09 size 0.54 0.64 local 0.51 0.0 net LED_A drill None
+    1 smd @ 108.89 114.0 net CC2
+    2 smd @ 109.91 114.0 net GND
+R3 116.3 105.6 90 F.Cu
+    1 smd @ 116.3 106.11 net 5V_SERVO
+    2 smd @ 116.3 105.09 net LED_A

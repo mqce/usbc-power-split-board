@@ -1,11 +1,11 @@
 """Parametric layout for usbc-power-split.
 Board origin (100, 100). USB-C flush on the left edge.
 J2 (KF301) and J3 (XH) both rot 90, plug/wire entry on the right edge.
-C1/C2: THT radial CP_Radial_D6.3mm_P2.50mm (hand-solder, DNP).
-usage: python3 scripts/layout.py  -> scripts/ops_layout.json and scripts/zones.json
+C1: THT radial CP_Radial_D6.3mm_P2.50mm (hand-solder, DNP).
 
 Historical Copper helper used to generate placement/zone ops.
-Do not re-run blindly: board height later grew from 21.5 mm to 24.3 mm (M2 holes).
+Do not run: board height later grew from 21.5 mm to 24.3 mm (M2 holes),
+D2/SS34 and C2 were removed, and C3 now sits beside J3.
 """
 import json, re
 from pathlib import Path
@@ -32,7 +32,6 @@ parts = {
     "J2": (129.64, 106.50, 90), # pin1 (+5V) lower, wires to the right
     "D2": (116.0, 116.60, 90),  # pad2 (A, 5V_SERVO) up, pad1 (K, 5V_ESP) down
     "C3": (111.8, 117.30, 0),
-    "C2": (121.0, 117.30, 0),   # pad1 (+5V_ESP) left, pad2 GND right
     "J3": (129.70, 117.80, 90), # pin1 (+5V) at origin (lower), latch/front to the right
 }
 

@@ -57,20 +57,6 @@
     "price": 0.032
    }
   },
-  "C37308": {
-   "jlc": {
-    "stock": 407245,
-    "type": "expand",
-    "pref": false,
-    "mpn": "RVT1C101M0605",
-    "price": 0.0276
-   },
-   "lcsc": {
-    "stock": 404500,
-    "mpn": "RVT1C101M0605",
-    "price": 0.026
-   }
-  },
   "C15850": {
    "jlc": {
     "stock": 9037331,

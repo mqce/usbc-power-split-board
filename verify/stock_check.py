@@ -1,5 +1,5 @@
 import json, subprocess, time
-parts=["C456012","C7542974","C19077523","C4747954","C37308","C15850","C25905","C25744","C2286","C474881","C158012"]
+parts=["C456012","C7542974","C19077523","C4747954","C15850","C25905","C25744","C2286","C474881","C158012"]
 out={}
 for c in parts:
     r=subprocess.run(["curl","-s","-m","20","-X","POST","https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList",

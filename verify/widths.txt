@@ -1,3 +1,4 @@
+# STALE copper-width scan from before C2 removal. 5V_ESP no longer exists.
 VBUS_RAW F.Cu area mm2 20.8
 VBUS_RAW B.Cu area mm2 0.0
 5V_SERVO F.Cu area mm2 116.1

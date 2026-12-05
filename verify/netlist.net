@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\repos\\usbc-power-split-board\\usbc-power-split.kicad_sch")
-		(date "2026-12-04T20:01:24")
+		(date "2026-12-05T14:50:35")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -127,93 +127,6 @@
 				(tstamps "/")
 			)
 			(tstamps "2e543442-c97d-40d7-bdc0-2fb575c85f11")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C2")
-			(value "100uF 16V")
-			(footprint "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
-			(datasheet "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Honor-Elec-RVT1C101M0605_C37308.pdf")
-			(description "THT radial D6.3 P2.50, hand-solder, DNP (not assembled by JLC); 470uF 10V 6.3mm also fits")
-			(fields
-				(field
-					(name "LCSC") "C37308")
-				(field
-					(name "MPN") "RVT1C101M0605")
-				(field
-					(name "Manufacturer") "Honor Elec")
-				(field
-					(name "JLC Class") "Extended")
-				(field
-					(name "Footprint") "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
-				(field
-					(name "Datasheet") "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Honor-Elec-RVT1C101M0605_C37308.pdf")
-				(field
-					(name "Description") "THT radial D6.3 P2.50, hand-solder, DNP (not assembled by JLC); 470uF 10V 6.3mm also fits")
-			)
-			(libsource
-				(lib "Device")
-				(part "C_Polarized")
-				(description "Polarized capacitor")
-			)
-			(property
-				(name "LCSC")
-				(value "C37308")
-			)
-			(property
-				(name "MPN")
-				(value "RVT1C101M0605")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Honor Elec")
-			)
-			(property
-				(name "JLC Class")
-				(value "Extended")
-			)
-			(property
-				(name "Sheetname")
-				(value "usbc-power-split")
-			)
-			(property
-				(name "Sheetfile")
-				(value "usbc-power-split.kicad_sch")
-			)
-			(property
-				(name "exclude_from_bom")
-			)
-			(property
-				(name "exclude_from_pos_files")
-			)
-			(property
-				(name "dnp")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "CP_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "4e313d41-439f-4bb5-b1cd-6b14c9daf0ba")
 			(units
 				(unit
 					(name "A")
@@ -1561,11 +1474,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C2")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "C3")
 				(pin "1")
 				(pintype "passive")
@@ -1637,11 +1545,6 @@
 			(class "Power")
 			(node
 				(ref "C1")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C2")
 				(pin "2")
 				(pintype "passive")
 			)
