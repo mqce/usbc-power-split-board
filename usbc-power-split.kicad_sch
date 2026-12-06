@@ -3161,7 +3161,7 @@
 		(fields_autoplaced yes)
 		(uuid "2e543442-c97d-40d7-bdc0-2fb575c85f11")
 		(property "Reference" "C1"
-			(at 139.106 57.851 0)
+			(at 138.9126 58.7502 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3170,8 +3170,8 @@
 				)
 			)
 		)
-		(property "Value" "470uF 10V"
-			(at 142.884 59.751 0)
+		(property "Value" "47uF 50V"
+			(at 142.0876 60.6298 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3191,7 +3191,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401241035_KNSCHA-RST470UF10V029_C4747954.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2110271230_CX-Dongguan-Chengxing-Elec-KS476M050E07RR0VH2FP0_C45100.pdf"
 			(at 134.62 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3202,7 +3202,7 @@
 				)
 			)
 		)
-		(property "Description" "THT radial D6.3 P2.50, hand-solder, DNP (not assembled by JLC)"
+		(property "Description" "THT radial D6.3 P2.50, 47uF ≥16V (C45100 is 50V), hand-solder, DNP (not assembled by JLC)"
 			(at 134.62 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3213,7 +3213,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4747954"
+		(property "LCSC" "C45100"
 			(at 134.62 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3224,7 +3224,7 @@
 				)
 			)
 		)
-		(property "MPN" "RST470UF10V029"
+		(property "MPN" "KS476M050E07RR0VH2FP0"
 			(at 134.62 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3235,7 +3235,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "KNSCHA"
+		(property "Manufacturer" "CX(Dongguan Chengxing Elec)"
 			(at 134.62 59.69 0)
 			(hide yes)
 			(show_name no)

@@ -9,7 +9,7 @@ the same side), pin 1 = +5V, pin 2 = GND, silk '+' only next to the +5V pin.
 
 Chain: USB-C (J1, CC1/CC2 5.1k each) -> F1 PTC 3.5A hold (1812L350/16GR, C7542974) -> 5V_SERVO node
   - D1 SMAJ5.0A TVS (5V_SERVO -> GND)
-  - C1 470uF/10V THT radial CP_Radial_D6.3mm_P2.50mm (DNP, hand-solder) -> J2
+  - C1 47uF ≥16V THT radial CP_Radial_D6.3mm_P2.50mm (DNP, hand-solder; recommended LCSC C45100 = 47uF 50V D6.3 P2.5) -> J2
   - R3 10k + D3 LED (dim power indicator)
   - C3 10uF 0805 beside J3 pin 1 (JST XH 2P)
     (no SS34, no second electrolytic: servo and ESP share 5V_SERVO directly)
@@ -19,13 +19,14 @@ Operational rule: power the ESP from J3 only — do not also plug the ESP board 
 (or any other 5V source) while J3 is connected.
 
 C1 is marked DNP / excluded from the JLCPCB BOM and CPL; it stays in the
-schematic and netlist. Hisashi will hand-solder it later. J1 is assembled.
+schematic and netlist for hand-solder later. J1 is assembled.
 C2 (100uF on the same 5V_SERVO node) was removed: it did not isolate the ESP
 rail and only added hot-plug charge. C3 sits next to J3.
 
-v1 capacitor decision (DNP / hand-solder):
-- C1 stays 470uF/10V (C4747954) for servo bulk. Prefer a 16V φ6.3 part
-  (220–330uF) at hand-solder time if TVS-clamp margin is a concern.
-- Do not add a second electrolytic on 5V_SERVO.
+v1 capacitor decision (DNP / hand-solder), revised 2026-12-06:
+- The servo adapter carries the servo-rail bulk (220 µF / 16 V) and SMAJ9.0A. This board is the dedicated 5 V feed for that adapter.
+- C1 is the local USB/ESP capacitor only: **47 µF / ≥16 V** in the existing 6.3 mm / 2.5 mm holes. Recommended part: CX KS476M050E07RR0VH2FP0 (LCSC C45100, 47 µF 50 V). Do not fit 470 µF — that stacks with the servo board's 220 µF on USB plug-in.
+- Footprint unchanged (`Capacitor_THT:CP_Radial_D6.3mm_P2.50mm`).
+- Do not add another electrolytic on 5V_SERVO.
 
 Files: intended_netlist.json, verify/, images/, copper-out/fab/, scripts/layout.py.
