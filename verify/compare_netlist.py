@@ -3,8 +3,8 @@ import json, re, sys
 from collections import defaultdict
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
-txt = open(sys.argv[1] if len(sys.argv) > 1 else ROOT / 'verify/netlist.net').read()
-intended = {k: v for k, v in json.load(open(ROOT / 'intended_netlist.json')).items() if not k.startswith('_')}
+txt = open(sys.argv[1] if len(sys.argv) > 1 else ROOT / 'verify/netlist.net', encoding='utf-8').read()
+intended = {k: v for k, v in json.load(open(ROOT / 'intended_netlist.json', encoding='utf-8')).items() if not k.startswith('_')}
 def parse(t):
     toks=re.findall(r'\(|\)|"(?:[^"\\]|\\.)*"|[^\s()]+',t); st=[[]]
     for k in toks:

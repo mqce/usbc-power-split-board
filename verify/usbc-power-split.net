@@ -1,0 +1,1647 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\repos\\usbc-power-split-board\\usbc-power-split.kicad_sch")
+		(date "2026-12-06T17:05:09")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "Usbc Power Split")
+				(company)
+				(rev "1")
+				(date "2026-12-03")
+				(source "usbc-power-split.kicad_sch")
+				(comment
+					(number "1")
+					(value "Blocks: CONNECTOR J2 · CONNECTOR J3 · MISC")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "47uF 50V")
+			(footprint "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2110271230_CX-Dongguan-Chengxing-Elec-KS476M050E07RR0VH2FP0_C45100.pdf")
+			(description "THT radial D6.3 P2.50, 47uF ≥16V (C45100 is 50V), hand-solder, DNP (not assembled by JLC)")
+			(fields
+				(field
+					(name "LCSC") "C45100")
+				(field
+					(name "MPN") "KS476M050E07RR0VH2FP0")
+				(field
+					(name "Manufacturer") "CX(Dongguan Chengxing Elec)")
+				(field
+					(name "JLC Class") "Extended")
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2110271230_CX-Dongguan-Chengxing-Elec-KS476M050E07RR0VH2FP0_C45100.pdf")
+				(field
+					(name "Description") "THT radial D6.3 P2.50, 47uF ≥16V (C45100 is 50V), hand-solder, DNP (not assembled by JLC)")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C45100")
+			)
+			(property
+				(name "MPN")
+				(value "KS476M050E07RR0VH2FP0")
+			)
+			(property
+				(name "Manufacturer")
+				(value "CX(Dongguan Chengxing Elec)")
+			)
+			(property
+				(name "JLC Class")
+				(value "Extended")
+			)
+			(property
+				(name "Sheetname")
+				(value "usbc-power-split")
+			)
+			(property
+				(name "Sheetfile")
+				(value "usbc-power-split.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
+				(name "dnp")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2e543442-c97d-40d7-bdc0-2fb575c85f11")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "10uF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(datasheet "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706853615591424")
+			(description "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			(fields
+				(field
+					(name "LCSC") "C15850")
+				(field
+					(name "MPN") "CL21A106KAYNNNE")
+				(field
+					(name "Manufacturer") "Samsung Electro Mechanics")
+				(field
+					(name "JLC Class") "Basic")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706853615591424")
+				(field
+					(name "Description") "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C15850")
+			)
+			(property
+				(name "MPN")
+				(value "CL21A106KAYNNNE")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung Electro Mechanics")
+			)
+			(property
+				(name "JLC Class")
+				(value "Basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "usbc-power-split")
+			)
+			(property
+				(name "Sheetfile")
+				(value "usbc-power-split.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1f967f5d-b92e-4e99-8804-958e71d42bf3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "SMAJ5.0A")
+			(footprint "Diode_SMD:D_SMA")
+			(datasheet "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8786203782187163648")
+			(fields
+				(field
+					(name "LCSC") "C19077523")
+				(field
+					(name "MPN") "SMAJ5.0A")
+				(field
+					(name "Manufacturer") "hongjiacheng")
+				(field
+					(name "JLC Class") "Preferred")
+				(field
+					(name "Footprint") "Diode_SMD:D_SMA")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8786203782187163648")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "copper-lcsc")
+				(part "SMAJ5.0A_C19077523")
+				(description "-55℃~+150℃ 400W@10/1000us 43.5A@10/1000us 5V 7V 800uA 9.2V IEC 61000-4-2 Single-channel TVS Unidirectional DO-214AC(SMA) ESD and Surge Protection (TVS/ESD) ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C19077523")
+			)
+			(property
+				(name "MPN")
+				(value "SMAJ5.0A")
+			)
+			(property
+				(name "Manufacturer")
+				(value "hongjiacheng")
+			)
+			(property
+				(name "JLC Class")
+				(value "Preferred")
+			)
+			(property
+				(name "Sheetname")
+				(value "usbc-power-split")
+			)
+			(property
+				(name "Sheetfile")
+				(value "usbc-power-split.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C19077523 SMAJ5.0A esd")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7098e30e-4e54-4c41-80b8-8d1b451511e5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "LED red")
+			(footprint "LED_SMD:LED_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8763907065070653440")
+			(description "-40℃~+85℃ 1.6mm x 0.8mm square LED 1.8V~2.4V 120° 20mA 300mcd 40mW 615nm~630nm 645nm Discrete Diode Red Water Clear 0603 LED Indication - Discrete ROHS")
+			(fields
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+				(field
+					(name "LCSC") "C2286")
+				(field
+					(name "MPN") "KT-0603R")
+				(field
+					(name "Manufacturer") "Hubei KENTO Elec")
+				(field
+					(name "JLC Class") "Basic")
+				(field
+					(name "Footprint") "LED_SMD:LED_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8763907065070653440")
+				(field
+					(name "Description") "-40℃~+85℃ 1.6mm x 0.8mm square LED 1.8V~2.4V 120° 20mA 300mcd 40mW 615nm~630nm 645nm Discrete Diode Red Water Clear 0603 LED Indication - Discrete ROHS")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "1=K 2=A")
+			)
+			(property
+				(name "LCSC")
+				(value "C2286")
+			)
+			(property
+				(name "MPN")
+				(value "KT-0603R")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Hubei KENTO Elec")
+			)
+			(property
+				(name "JLC Class")
+				(value "Basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "usbc-power-split")
+			)
+			(property
+				(name "Sheetfile")
+				(value "usbc-power-split.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "32eb3c61-7bca-495e-a418-f76f72f54d40")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F1")
+			(value "1812L350/16GR")
+			(footprint "Fuse:Fuse_1812_4532Metric")
+			(datasheet "https://www.lcsc.com/product-detail/C7542974.html")
+			(description "PTC resettable fuse 1812, Ihold 3.5A, Itrip 6A, Vmax 16V")
+			(fields
+				(field
+					(name "LCSC") "C7542974")
+				(field
+					(name "MPN") "1812L350/16GR")
+				(field
+					(name "Manufacturer") "LUTE")
+				(field
+					(name "JLC Class") "Extended")
+				(field
+					(name "Footprint") "Fuse:Fuse_1812_4532Metric")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/product-detail/C7542974.html")
+				(field
+					(name "Description") "PTC resettable fuse 1812, Ihold 3.5A, Itrip 6A, Vmax 16V")
+			)
+			(libsource
+				(lib "Device")
+				(part "Polyfuse")
+				(description "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(property
+				(name "LCSC")
+				(value "C7542974")
+			)
+			(property
+				(name "MPN")
+				(value "1812L350/16GR")
+			)
+			(property
+				(name "Manufacturer")
+				(value "LUTE")
+			)
+			(property
+				(name "JLC Class")
+				(value "Extended")
+			)
+			(property
+				(name "Sheetname")
+				(value "usbc-power-split")
+			)
+			(property
+				(name "Sheetfile")
+				(value "usbc-power-split.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resettable fuse PTC PPTC polyfuse polyswitch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*polyfuse* *PTC*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ead09412-452f-4ef2-ae75-fa152950a094")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "H1")
+			(value "M2")
+			(footprint "MountingHole:MountingHole_2.2mm_M2")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_2.2mm_M2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "usbc-power-split")
+			)
+			(property
+				(name "Sheetfile")
+				(value "usbc-power-split.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "16488515-e3f4-4f7f-9846-33f8651bb109")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H2")
+			(value "M2")
+			(footprint "MountingHole:MountingHole_2.2mm_M2")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_2.2mm_M2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "usbc-power-split")
+			)
+			(property
+				(name "Sheetfile")
+				(value "usbc-power-split.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d4c59b4e-935e-40f3-aa56-684432b52671")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "TYPE-C 6P")
+			(footprint "copper-lcsc:TYPE-C-SMD_TYPE-C-6P_1")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2012031006_SHOU-HAN-TYPE-C-6P_C456012.pdf")
+			(description "USB-C 6P power-only 3A, VBUS/GND/CC1/CC2")
+			(fields
+				(field
+					(name "LCSC") "C456012")
+				(field
+					(name "MPN") "TYPE-C 6P")
+				(field
+					(name "Manufacturer") "SHOU HAN")
+				(field
+					(name "JLC Class") "Extended")
+				(field
+					(name "Source") "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+				(field
+					(name "Footprint") "copper-lcsc:TYPE-C-SMD_TYPE-C-6P_1")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2012031006_SHOU-HAN-TYPE-C-6P_C456012.pdf")
+				(field
+					(name "Description") "USB-C 6P power-only 3A, VBUS/GND/CC1/CC2")
+			)
+			(libsource
+				(lib "copper-lcsc")
+				(part "TYPE-C_6P_C456012")
+				(description "-30℃~+85℃ 1 3,000 Cycles 3A 5V 6.8mm 6P Black Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C456012")
+			)
+			(property
+				(name "MPN")
+				(value "TYPE-C 6P")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SHOU HAN")
+			)
+			(property
+				(name "JLC Class")
+				(value "Extended")
+			)
+			(property
+				(name "Source")
+				(value "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+			)
+			(property
+				(name "Sheetname")
+				(value "usbc-power-split")
+			)
+			(property
+				(name "Sheetfile")
+				(value "usbc-power-split.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C456012 TYPE-C 6P usb_connector")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b646df8a-e2b0-4064-b8bf-41f4058fac51")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "B12")
+						)
+						(pin
+							(num "B9")
+						)
+						(pin
+							(num "A5")
+						)
+						(pin
+							(num "B5")
+						)
+						(pin
+							(num "A9")
+						)
+						(pin
+							(num "A12")
+						)
+						(pin
+							(num "7")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "KF301-5.0-2P")
+			(footprint "copper-lcsc:CONN-TH_P5.00_KF301-5.0-2P")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2303171000_Cixi-Kefa-Elec-KF301-5-0-2P_C474881.pdf")
+			(description "-30℃~+120℃ 1 1.5 14~22 17A 1x2P 2 250V 2P 5mm Blue Through Hole 插件,P=5mm Screw Terminal Blocks ROHS")
+			(fields
+				(field
+					(name "LCSC") "C474881")
+				(field
+					(name "MPN") "KF301-5.0-2P")
+				(field
+					(name "Manufacturer") "Cixi Kefa Elec")
+				(field
+					(name "JLC Class") "Extended")
+				(field
+					(name "Footprint Source") "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+				(field
+					(name "Footprint") "copper-lcsc:CONN-TH_P5.00_KF301-5.0-2P")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2303171000_Cixi-Kefa-Elec-KF301-5-0-2P_C474881.pdf")
+				(field
+					(name "Description") "-30℃~+120℃ 1 1.5 14~22 17A 1x2P 2 250V 2P 5mm Blue Through Hole 插件,P=5mm Screw Terminal Blocks ROHS")
+			)
+			(libsource
+				(lib "Connector")
+				(part "Screw_Terminal_01x02")
+				(description "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "LCSC")
+				(value "C474881")
+			)
+			(property
+				(name "MPN")
+				(value "KF301-5.0-2P")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Cixi Kefa Elec")
+			)
+			(property
+				(name "JLC Class")
+				(value "Extended")
+			)
+			(property
+				(name "Footprint Source")
+				(value "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+			)
+			(property
+				(name "Sheetname")
+				(value "usbc-power-split")
+			)
+			(property
+				(name "Sheetfile")
+				(value "usbc-power-split.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "screw terminal")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TerminalBlock*:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4a295274-247b-48ac-9843-a41010322328")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "B2B-XH-A(LF)(SN)")
+			(footprint "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_JST-B2B-XH-A-LF-SN_C158012.pdf")
+			(description "-25℃~+85℃ 1 1x2P 2 2.5mm 250V 2P 3A 5.75mm 7.4mm 7mm Brass K Pin PA66 Through Hole Tin UL94V-0 White XH 插件,P=2.5mm Wire To Board Connector ROHS")
+			(fields
+				(field
+					(name "LCSC") "C158012")
+				(field
+					(name "MPN") "B2B-XH-A(LF)(SN)")
+				(field
+					(name "Manufacturer") "JST")
+				(field
+					(name "JLC Class") "Extended")
+				(field
+					(name "Footprint") "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_JST-B2B-XH-A-LF-SN_C158012.pdf")
+				(field
+					(name "Description") "-25℃~+85℃ 1 1x2P 2 2.5mm 250V 2P 3A 5.75mm 7.4mm 7mm Brass K Pin PA66 Through Hole Tin UL94V-0 White XH 插件,P=2.5mm Wire To Board Connector ROHS")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x02")
+				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "LCSC")
+				(value "C158012")
+			)
+			(property
+				(name "MPN")
+				(value "B2B-XH-A(LF)(SN)")
+			)
+			(property
+				(name "Manufacturer")
+				(value "JST")
+			)
+			(property
+				(name "JLC Class")
+				(value "Extended")
+			)
+			(property
+				(name "Sheetname")
+				(value "usbc-power-split")
+			)
+			(property
+				(name "Sheetfile")
+				(value "usbc-power-split.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f107c06f-0403-4b67-9dbd-42dbf447e036")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "5.1k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(datasheet "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706036003409920")
+			(description "-55℃~+155℃ 5.1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS")
+			(fields
+				(field
+					(name "LCSC") "C25905")
+				(field
+					(name "MPN") "0402WGF5101TCE")
+				(field
+					(name "Manufacturer") "UNI ROYAL Uniroyal Elec")
+				(field
+					(name "JLC Class") "Basic")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706036003409920")
+				(field
+					(name "Description") "-55℃~+155℃ 5.1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C25905")
+			)
+			(property
+				(name "MPN")
+				(value "0402WGF5101TCE")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI ROYAL Uniroyal Elec")
+			)
+			(property
+				(name "JLC Class")
+				(value "Basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "usbc-power-split")
+			)
+			(property
+				(name "Sheetfile")
+				(value "usbc-power-split.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5ef19ad9-e25f-4d01-be5d-e32f8196dfff")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "5.1k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(datasheet "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706036003409920")
+			(description "-55℃~+155℃ 5.1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS")
+			(fields
+				(field
+					(name "LCSC") "C25905")
+				(field
+					(name "MPN") "0402WGF5101TCE")
+				(field
+					(name "Manufacturer") "UNI ROYAL Uniroyal Elec")
+				(field
+					(name "JLC Class") "Basic")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706036003409920")
+				(field
+					(name "Description") "-55℃~+155℃ 5.1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C25905")
+			)
+			(property
+				(name "MPN")
+				(value "0402WGF5101TCE")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI ROYAL Uniroyal Elec")
+			)
+			(property
+				(name "JLC Class")
+				(value "Basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "usbc-power-split")
+			)
+			(property
+				(name "Sheetfile")
+				(value "usbc-power-split.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "009582e6-f6a5-432c-9ef1-05ab069c6417")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf")
+			(description "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS")
+			(fields
+				(field
+					(name "LCSC") "C25744")
+				(field
+					(name "MPN") "0402WGF1002TCE")
+				(field
+					(name "Manufacturer") "UNI ROYAL Uniroyal Elec")
+				(field
+					(name "JLC Class") "Basic")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf")
+				(field
+					(name "Description") "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C25744")
+			)
+			(property
+				(name "MPN")
+				(value "0402WGF1002TCE")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI ROYAL Uniroyal Elec")
+			)
+			(property
+				(name "JLC Class")
+				(value "Basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "usbc-power-split")
+			)
+			(property
+				(name "Sheetfile")
+				(value "usbc-power-split.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d08312bd-f4e0-4af2-ab1a-723c161c6827")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups
+		(group
+			(name "copper:layout:ca1bf6e2df37")
+			(uuid "/d16efb7e-f9a4-549d-ae3e-8889a3a6b4f0")
+			(lib_id "")
+			(members
+				(member
+					(uuid "/32ab533f-9ef3-50b4-8786-86c4b95e930b")
+				)
+				(member
+					(uuid "/93acb6a7-cf4d-5a43-b12d-6335b81f0f85")
+				)
+				(member
+					(uuid "/a4775f7d-68c0-5a16-9a94-fb10369b03b7")
+				)
+			)
+		)
+		(group
+			(name "copper:block:J3")
+			(uuid "/32ab533f-9ef3-50b4-8786-86c4b95e930b")
+			(lib_id "")
+			(members)
+		)
+		(group
+			(name "copper:block:_misc")
+			(uuid "/93acb6a7-cf4d-5a43-b12d-6335b81f0f85")
+			(lib_id "")
+			(members)
+		)
+		(group
+			(name "copper:block:J2")
+			(uuid "/a4775f7d-68c0-5a16-9a94-fb10369b03b7")
+			(lib_id "")
+			(members)
+		)
+	)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector")
+			(part "Screw_Terminal_01x02")
+			(description "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "TerminalBlock*:*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Screw_Terminal_01x02")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x02")
+			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x02")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C_Polarized")
+			(description "Polarized capacitor")
+			(footprints
+				(fp "CP_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C_Polarized")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "LED")
+			(description "Light emitting diode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "Polyfuse")
+			(description "Resettable fuse, polymeric positive temperature coefficient")
+			(footprints
+				(fp "*polyfuse*")
+				(fp "*PTC*")
+			)
+			(fields
+				(field
+					(name "Reference") "F")
+				(field
+					(name "Value") "Polyfuse")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mechanical")
+			(part "MountingHole")
+			(description "Mounting Hole without connection")
+			(footprints
+				(fp "MountingHole*")
+			)
+			(fields
+				(field
+					(name "Reference") "H")
+				(field
+					(name "Value") "MountingHole")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+		)
+		(libpart
+			(lib "copper-lcsc")
+			(part "SMAJ5.0A_C19077523")
+			(description "-55℃~+150℃ 400W@10/1000us 43.5A@10/1000us 5V 7V 800uA 9.2V IEC 61000-4-2 Single-channel TVS Unidirectional DO-214AC(SMA) ESD and Surge Protection (TVS/ESD) ROHS")
+			(docs "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312041002_hongjiacheng-SMAJ5-0A_C19077523.pdf")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "SMAJ5.0A")
+				(field
+					(name "Footprint") "copper-lcsc:SMA_L4.3-W2.6-LS5.0-RD")
+				(field
+					(name "Datasheet") "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312041002_hongjiacheng-SMAJ5-0A_C19077523.pdf")
+				(field
+					(name "Description") "-55℃~+150℃ 400W@10/1000us 43.5A@10/1000us 5V 7V 800uA 9.2V IEC 61000-4-2 Single-channel TVS Unidirectional DO-214AC(SMA) ESD and Surge Protection (TVS/ESD) ROHS")
+				(field
+					(name "LCSC") "C19077523")
+				(field
+					(name "MPN") "SMAJ5.0A")
+				(field
+					(name "Manufacturer") "hongjiacheng")
+				(field
+					(name "JLC Class") "Preferred")
+				(field
+					(name "Source") "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "copper-lcsc")
+			(part "TYPE-C_6P_C456012")
+			(description "-30℃~+85℃ 1 3,000 Cycles 3A 5V 6.8mm 6P Black Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS")
+			(docs "https://www.lcsc.com/datasheet/lcsc_datasheet_2012031006_SHOU-HAN-TYPE-C-6P_C456012.pdf")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "TYPE-C 6P")
+				(field
+					(name "Footprint") "copper-lcsc:TYPE-C-SMD_TYPE-C-6P_1")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2012031006_SHOU-HAN-TYPE-C-6P_C456012.pdf")
+				(field
+					(name "Description") "-30℃~+85℃ 1 3,000 Cycles 3A 5V 6.8mm 6P Black Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS")
+				(field
+					(name "LCSC") "C456012")
+				(field
+					(name "MPN") "TYPE-C 6P")
+				(field
+					(name "Manufacturer") "SHOU HAN")
+				(field
+					(name "JLC Class") "Extended")
+				(field
+					(name "Source") "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+			)
+			(pins
+				(pin
+					(num "7")
+					(name "EH")
+					(type "passive")
+				)
+				(pin
+					(num "A5")
+					(name "CC1")
+					(type "passive")
+				)
+				(pin
+					(num "A9")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "A12")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B5")
+					(name "CC2")
+					(type "passive")
+				)
+				(pin
+					(num "B9")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "B12")
+					(name "GND")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "copper-lcsc")
+			(uri "${KIPRJMOD}/libs/copper-lcsc.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "5V_SERVO")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "F1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "CC1")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A5")
+				(pinfunction "CC1_A5")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "CC2")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B5")
+				(pinfunction "CC2_B5")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "GND")
+			(class "Power")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "7")
+				(pinfunction "EH_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A12")
+				(pinfunction "GND_A12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B12")
+				(pinfunction "GND_B12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "LED_A")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "VBUS_RAW")
+			(class "Power")
+			(node
+				(ref "F1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A9")
+				(pinfunction "VBUS_A9")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B9")
+				(pinfunction "VBUS_B9")
+				(pintype "passive")
+			)
+		)
+	)
+)

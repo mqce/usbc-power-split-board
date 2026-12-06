@@ -5,10 +5,14 @@ Board 34.0 x 24.3 mm, 2 layers, 1.6 mm. Two NPTH M2 mounting holes (H1/H2, Mount
 USB-C is SHOU HAN TYPE-C 6P (C456012, JLC Extended, 3A, EasyEDA footprint):
 VBUS A9/B9, GND A12/B12, CC1 A5, CC2 B5, shell legs pin 7. Front flush with
 the left board edge. J2 and J3 both face the right edge (wire/plug entry on
-the same side), pin 1 = +5V, pin 2 = GND, silk '+' only next to the +5V pin.
+the same side), pin 1 = +5V, pin 2 = GND. Front silk has '+' beside pin 1 and
+'-' beside pin 2; back silk has SERVO / ESP labels. D1 is unidirectional SMAJ5.0A
+(symbol copper-lcsc:SMAJ5.0A_C19077523): pad 1 = cathode = 5V_SERVO, pad 2 = anode = GND,
+footprint Diode_SMD:D_SMA. GND / 5V_SERVO zones use thermal reliefs (spoke 0.6 mm);
+Z_VBUS stays solid on the USB-C SMD pads.
 
 Chain: USB-C (J1, CC1/CC2 5.1k each) -> F1 PTC 3.5A hold (1812L350/16GR, C7542974) -> 5V_SERVO node
-  - D1 SMAJ5.0A TVS (5V_SERVO -> GND)
+  - D1 SMAJ5.0A unidirectional TVS (cathode on 5V_SERVO, anode on GND)
   - C1 47uF ≥16V THT radial CP_Radial_D6.3mm_P2.50mm (DNP, hand-solder; recommended LCSC C45100 = 47uF 50V D6.3 P2.5) -> J2
   - R3 10k + D3 LED (dim power indicator)
   - C3 10uF 0805 beside J3 pin 1 (JST XH 2P)

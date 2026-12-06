@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\repos\\usbc-power-split-board\\usbc-power-split.kicad_sch")
-		(date "2026-12-05T14:50:35")
+		(date "2026-12-06T17:05:09")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -56,25 +56,25 @@
 	(components
 		(comp
 			(ref "C1")
-			(value "470uF 10V")
+			(value "47uF 50V")
 			(footprint "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
-			(datasheet "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401241035_KNSCHA-RST470UF10V029_C4747954.pdf")
-			(description "THT radial D6.3 P2.50, hand-solder, DNP (not assembled by JLC)")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2110271230_CX-Dongguan-Chengxing-Elec-KS476M050E07RR0VH2FP0_C45100.pdf")
+			(description "THT radial D6.3 P2.50, 47uF ≥16V (C45100 is 50V), hand-solder, DNP (not assembled by JLC)")
 			(fields
 				(field
-					(name "LCSC") "C4747954")
+					(name "LCSC") "C45100")
 				(field
-					(name "MPN") "RST470UF10V029")
+					(name "MPN") "KS476M050E07RR0VH2FP0")
 				(field
-					(name "Manufacturer") "KNSCHA")
+					(name "Manufacturer") "CX(Dongguan Chengxing Elec)")
 				(field
 					(name "JLC Class") "Extended")
 				(field
 					(name "Footprint") "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
 				(field
-					(name "Datasheet") "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401241035_KNSCHA-RST470UF10V029_C4747954.pdf")
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2110271230_CX-Dongguan-Chengxing-Elec-KS476M050E07RR0VH2FP0_C45100.pdf")
 				(field
-					(name "Description") "THT radial D6.3 P2.50, hand-solder, DNP (not assembled by JLC)")
+					(name "Description") "THT radial D6.3 P2.50, 47uF ≥16V (C45100 is 50V), hand-solder, DNP (not assembled by JLC)")
 			)
 			(libsource
 				(lib "Device")
@@ -83,15 +83,15 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C4747954")
+				(value "C45100")
 			)
 			(property
 				(name "MPN")
-				(value "RST470UF10V029")
+				(value "KS476M050E07RR0VH2FP0")
 			)
 			(property
 				(name "Manufacturer")
-				(value "KNSCHA")
+				(value "CX(Dongguan Chengxing Elec)")
 			)
 			(property
 				(name "JLC Class")
@@ -242,9 +242,9 @@
 				)
 			)
 			(libsource
-				(lib "Device")
-				(part "D_TVS")
-				(description "Bidirectional transient-voltage-suppression diode")
+				(lib "copper-lcsc")
+				(part "SMAJ5.0A_C19077523")
+				(description "-55℃~+150℃ 400W@10/1000us 43.5A@10/1000us 5V 7V 800uA 9.2V IEC 61000-4-2 Single-channel TVS Unidirectional DO-214AC(SMA) ESD and Surge Protection (TVS/ESD) ROHS")
 			)
 			(property
 				(name "LCSC")
@@ -272,11 +272,7 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "diode TVS thyrector")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+				(value "C19077523 SMAJ5.0A esd")
 			)
 			(sheetpath
 				(names "/")
@@ -1227,43 +1223,6 @@
 		)
 		(libpart
 			(lib "Device")
-			(part "D_TVS")
-			(description "Bidirectional transient-voltage-suppression diode")
-			(footprints
-				(fp "TO-???*")
-				(fp "*_Diode_*")
-				(fp "*SingleDiode*")
-				(fp "D_*")
-			)
-			(fields
-				(field
-					(name "Reference") "D")
-				(field
-					(name "Value") "D_TVS")
-				(field
-					(name "Footprint")
-				)
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Bidirectional transient-voltage-suppression diode")
-			)
-			(pins
-				(pin
-					(num "1")
-					(name "A1")
-					(type "passive")
-				)
-				(pin
-					(num "2")
-					(name "A2")
-					(type "passive")
-				)
-			)
-		)
-		(libpart
-			(lib "Device")
 			(part "LED")
 			(description "Light emitting diode")
 			(footprints
@@ -1393,6 +1352,46 @@
 		)
 		(libpart
 			(lib "copper-lcsc")
+			(part "SMAJ5.0A_C19077523")
+			(description "-55℃~+150℃ 400W@10/1000us 43.5A@10/1000us 5V 7V 800uA 9.2V IEC 61000-4-2 Single-channel TVS Unidirectional DO-214AC(SMA) ESD and Surge Protection (TVS/ESD) ROHS")
+			(docs "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312041002_hongjiacheng-SMAJ5-0A_C19077523.pdf")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "SMAJ5.0A")
+				(field
+					(name "Footprint") "copper-lcsc:SMA_L4.3-W2.6-LS5.0-RD")
+				(field
+					(name "Datasheet") "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312041002_hongjiacheng-SMAJ5-0A_C19077523.pdf")
+				(field
+					(name "Description") "-55℃~+150℃ 400W@10/1000us 43.5A@10/1000us 5V 7V 800uA 9.2V IEC 61000-4-2 Single-channel TVS Unidirectional DO-214AC(SMA) ESD and Surge Protection (TVS/ESD) ROHS")
+				(field
+					(name "LCSC") "C19077523")
+				(field
+					(name "MPN") "SMAJ5.0A")
+				(field
+					(name "Manufacturer") "hongjiacheng")
+				(field
+					(name "JLC Class") "Preferred")
+				(field
+					(name "Source") "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "copper-lcsc")
 			(part "TYPE-C_6P_C456012")
 			(description "-30℃~+85℃ 1 3,000 Cycles 3A 5V 6.8mm 6P Black Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS")
 			(docs "https://www.lcsc.com/datasheet/lcsc_datasheet_2012031006_SHOU-HAN-TYPE-C-6P_C456012.pdf")
@@ -1481,7 +1480,7 @@
 			(node
 				(ref "D1")
 				(pin "1")
-				(pinfunction "A1_1")
+				(pinfunction "K_1")
 				(pintype "passive")
 			)
 			(node
@@ -1556,7 +1555,7 @@
 			(node
 				(ref "D1")
 				(pin "2")
-				(pinfunction "A2_2")
+				(pinfunction "A_2")
 				(pintype "passive")
 			)
 			(node
