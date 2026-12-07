@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\repos\\usbc-power-split-board\\kicad\\usbc-power-split.kicad_sch")
-		(date "2026-12-07T15:15:10")
+		(date "2026-12-07T15:29:56")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
