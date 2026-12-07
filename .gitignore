@@ -8,6 +8,7 @@ fp-info-cache
 # Copper / agent tooling (not needed to open the board)
 .copper/
 copper-out/
+kicad/copper-out/
 log.jsonl
 verify/svg/
 .history/

@@ -1,5 +1,5 @@
 {
- "_note": "usbc-power-split: USB-C 5V -> PTC 1812L350/16GR (C7542974) -> TVS -> shared 5V (servo KF301 + ESP XH2). No SS34, no C2: ESP must be powered only from J3 (no USB simultaneous). J1 is SHOU HAN TYPE-C 6P C456012 (EasyEDA footprint): A9/B9=VBUS, A12/B12=GND, A5=CC1, B5=CC2, pin 7=EH shell x4. D1 TVS 1=K(cathode, to +5V) 2=A(GND); D3 LED 1=K 2=A; C1 polarized 1=+ 2=- THT DNP 47uF>=16V (C45100 47uF 50V D6.3 P2.5); C3 10uF beside J3; J2 KF301 1=5V 2=GND; J3 XH 1=5V 2=GND.",
+ "_note": "usbc-power-split: USB-C 5V or J4 spare input (1=+ on VBUS_RAW, 2=GND, 1.0 mm PTH, not in BOM) -> PTC 1812L350/16GR (C7542974) -> 5V_SERVO (servo KF301) -> D2 SS34 (C8678, 1=K cathode=5V_ESP, 2=A anode=5V_SERVO) -> 5V_ESP (C3 + J3 XH2). No C2. Do not connect USB and J4 together. ESP must be powered only from J3 (no USB simultaneous). J1 is SHOU HAN TYPE-C 6P C456012 (EasyEDA footprint): A9/B9=VBUS, A12/B12=GND, A5=CC1, B5=CC2, pin 7=EH shell x4. D1 TVS 1=K(cathode, to +5V) 2=A(GND); D3 LED 1=K 2=A; C1 polarized 1=+ 2=- THT DNP 47uF>=16V (C45100 47uF 50V D6.3 P2.5); C3 10uF beside J3; J2 KF301 1=5V 2=GND; J3 XH 1=5V 2=GND.",
  "GND": [
   "J1.A12",
   "J1.B12",
@@ -11,21 +11,27 @@
   "C3.2",
   "J2.2",
   "J3.2",
+  "J4.2",
   "D3.1"
  ],
  "VBUS_RAW": [
   "J1.A9",
   "J1.B9",
-  "F1.1"
+  "F1.1",
+  "J4.1"
  ],
  "5V_SERVO": [
   "F1.2",
   "D1.1",
   "C1.1",
-  "C3.1",
+  "D2.2",
   "J2.1",
-  "J3.1",
   "R3.1"
+ ],
+ "5V_ESP": [
+  "D2.1",
+  "C3.1",
+  "J3.1"
  ],
  "CC1": [
   "J1.A5",

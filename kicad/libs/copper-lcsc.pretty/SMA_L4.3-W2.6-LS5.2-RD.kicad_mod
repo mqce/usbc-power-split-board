@@ -217,4 +217,15 @@
 		(size 2 2)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 	)
+	(model "${KIPRJMOD}/libs/copper-lcsc.3dshapes/SMA_L4.3-W2.6-LS5.2-RD.step"
+		(offset
+			(xyz 0 0 0.1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

@@ -1,8 +1,8 @@
 (export
 	(version "E")
 	(design
-		(source "C:\\repos\\usbc-power-split-board\\usbc-power-split.kicad_sch")
-		(date "2026-12-06T17:05:09")
+		(source "C:\\repos\\usbc-power-split-board\\kicad\\usbc-power-split.kicad_sch")
+		(date "2026-12-07T15:15:10")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -279,6 +279,86 @@
 				(tstamps "/")
 			)
 			(tstamps "7098e30e-4e54-4c41-80b8-8d1b451511e5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "SS34")
+			(footprint "copper-lcsc:SMA_L4.3-W2.6-LS5.2-RD")
+			(datasheet "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586172667489079296")
+			(description "-55℃~+125℃ 3A 40V 500uA@40V 550mV@3A Independent SMA(DO-214AC) Schottky Diodes ROHS")
+			(fields
+				(field
+					(name "LCSC") "C8678")
+				(field
+					(name "MPN") "SS34")
+				(field
+					(name "Manufacturer") "MDD Microdiode Semiconductor")
+				(field
+					(name "JLC Class") "Basic")
+				(field
+					(name "Source") "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+				(field
+					(name "Footprint") "copper-lcsc:SMA_L4.3-W2.6-LS5.2-RD")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586172667489079296")
+				(field
+					(name "Description") "-55℃~+125℃ 3A 40V 500uA@40V 550mV@3A Independent SMA(DO-214AC) Schottky Diodes ROHS")
+			)
+			(libsource
+				(lib "copper-lcsc")
+				(part "SS34_C8678")
+				(description "-55℃~+125℃ 3A 40V 500uA@40V 550mV@3A Independent SMA(DO-214AC) Schottky Diodes ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C8678")
+			)
+			(property
+				(name "MPN")
+				(value "SS34")
+			)
+			(property
+				(name "Manufacturer")
+				(value "MDD Microdiode Semiconductor")
+			)
+			(property
+				(name "JLC Class")
+				(value "Basic")
+			)
+			(property
+				(name "Source")
+				(value "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+			)
+			(property
+				(name "Sheetname")
+				(value "usbc-power-split")
+			)
+			(property
+				(name "Sheetfile")
+				(value "usbc-power-split.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C8678 SS34 schottky")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6a0e1807-2375-4886-a744-ad3c5d4a2970")
 			(units
 				(unit
 					(name "A")
@@ -813,6 +893,62 @@
 			)
 		)
 		(comp
+			(ref "J4")
+			(value "5V IN")
+			(footprint "copper-lcsc:Spare_5V_IN_1x02_P2.54mm")
+			(datasheet "~")
+			(description "Spare 5V input holes, hand-soldered wire, not for use together with USB")
+			(fields
+				(field
+					(name "Footprint") "copper-lcsc:Spare_5V_IN_1x02_P2.54mm")
+				(field
+					(name "Datasheet") "~")
+				(field
+					(name "Description") "Spare 5V input holes, hand-soldered wire, not for use together with USB")
+			)
+			(libsource
+				(lib "copper-lcsc")
+				(part "Spare_5V_IN_1x02")
+				(description "Spare 5V input holes, hand-soldered wire, not for use together with USB")
+			)
+			(property
+				(name "Sheetname")
+				(value "usbc-power-split")
+			)
+			(property
+				(name "Sheetfile")
+				(value "usbc-power-split.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
+				(name "ki_keywords")
+				(value "5V input spare PTH")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "280c4128-e733-45f2-9dcc-1e1c3986f200")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "R1")
 			(value "5.1k")
 			(footprint "Resistor_SMD:R_0402_1005Metric")
@@ -1049,22 +1185,6 @@
 	)
 	(groups
 		(group
-			(name "copper:layout:ca1bf6e2df37")
-			(uuid "/d16efb7e-f9a4-549d-ae3e-8889a3a6b4f0")
-			(lib_id "")
-			(members
-				(member
-					(uuid "/32ab533f-9ef3-50b4-8786-86c4b95e930b")
-				)
-				(member
-					(uuid "/93acb6a7-cf4d-5a43-b12d-6335b81f0f85")
-				)
-				(member
-					(uuid "/a4775f7d-68c0-5a16-9a94-fb10369b03b7")
-				)
-			)
-		)
-		(group
 			(name "copper:block:J3")
 			(uuid "/32ab533f-9ef3-50b4-8786-86c4b95e930b")
 			(lib_id "")
@@ -1081,6 +1201,22 @@
 			(uuid "/a4775f7d-68c0-5a16-9a94-fb10369b03b7")
 			(lib_id "")
 			(members)
+		)
+		(group
+			(name "copper:layout:ca1bf6e2df37")
+			(uuid "/d16efb7e-f9a4-549d-ae3e-8889a3a6b4f0")
+			(lib_id "")
+			(members
+				(member
+					(uuid "/32ab533f-9ef3-50b4-8786-86c4b95e930b")
+				)
+				(member
+					(uuid "/93acb6a7-cf4d-5a43-b12d-6335b81f0f85")
+				)
+				(member
+					(uuid "/a4775f7d-68c0-5a16-9a94-fb10369b03b7")
+				)
+			)
 		)
 	)
 	(variants)
@@ -1392,6 +1528,76 @@
 		)
 		(libpart
 			(lib "copper-lcsc")
+			(part "SS34_C8678")
+			(description "-55℃~+125℃ 3A 40V 500uA@40V 550mV@3A Independent SMA(DO-214AC) Schottky Diodes ROHS")
+			(docs "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586172667489079296")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "SS34")
+				(field
+					(name "Footprint") "copper-lcsc:SMA_L4.3-W2.6-LS5.2-RD")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586172667489079296")
+				(field
+					(name "Description") "-55℃~+125℃ 3A 40V 500uA@40V 550mV@3A Independent SMA(DO-214AC) Schottky Diodes ROHS")
+				(field
+					(name "LCSC") "C8678")
+				(field
+					(name "MPN") "SS34")
+				(field
+					(name "Manufacturer") "MDD Microdiode Semiconductor")
+				(field
+					(name "JLC Class") "Basic")
+				(field
+					(name "Source") "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "copper-lcsc")
+			(part "Spare_5V_IN_1x02")
+			(description "Spare 5V input holes, hand-soldered wire, not for use together with USB")
+			(docs "~")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Spare_5V_IN_1x02")
+				(field
+					(name "Footprint") "copper-lcsc:Spare_5V_IN_1x02_P2.54mm")
+				(field
+					(name "Datasheet") "~")
+				(field
+					(name "Description") "Spare 5V input holes, hand-soldered wire, not for use together with USB")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "+")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "-")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "copper-lcsc")
 			(part "TYPE-C_6P_C456012")
 			(description "-30℃~+85℃ 1 3,000 Cycles 3A 5V 6.8mm 6P Black Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS")
 			(docs "https://www.lcsc.com/datasheet/lcsc_datasheet_2012031006_SHOU-HAN-TYPE-C-6P_C456012.pdf")
@@ -1465,6 +1671,28 @@
 	(nets
 		(net
 			(code "1")
+			(name "5V_ESP")
+			(class "Default")
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
 			(name "5V_SERVO")
 			(class "Default")
 			(node
@@ -1473,14 +1701,15 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C3")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "D1")
 				(pin "1")
 				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "A_2")
 				(pintype "passive")
 			)
 			(node
@@ -1495,19 +1724,13 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J3")
-				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "R3")
 				(pin "1")
 				(pintype "passive")
 			)
 		)
 		(net
-			(code "2")
+			(code "3")
 			(name "CC1")
 			(class "Default")
 			(node
@@ -1523,7 +1746,7 @@
 			)
 		)
 		(net
-			(code "3")
+			(code "4")
 			(name "CC2")
 			(class "Default")
 			(node
@@ -1539,7 +1762,7 @@
 			)
 		)
 		(net
-			(code "4")
+			(code "5")
 			(name "GND")
 			(class "Power")
 			(node
@@ -1595,6 +1818,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "J4")
+				(pin "2")
+				(pinfunction "-_2")
+				(pintype "passive")
+			)
+			(node
 				(ref "R1")
 				(pin "2")
 				(pintype "passive")
@@ -1606,7 +1835,7 @@
 			)
 		)
 		(net
-			(code "5")
+			(code "6")
 			(name "LED_A")
 			(class "Default")
 			(node
@@ -1622,7 +1851,7 @@
 			)
 		)
 		(net
-			(code "6")
+			(code "7")
 			(name "VBUS_RAW")
 			(class "Power")
 			(node
@@ -1640,6 +1869,12 @@
 				(ref "J1")
 				(pin "B9")
 				(pinfunction "VBUS_B9")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "1")
+				(pinfunction "+_1")
 				(pintype "passive")
 			)
 		)

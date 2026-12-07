@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-06T17:05:13",
+    "date": "2026-12-07T15:15:11",
     "ignored_checks": [
         {
             "description": "Footprint has no courtyard defined",
@@ -41,7 +41,7 @@
                     "description": "セグメント (Edge.Cuts 上)",
                     "pos": {
                         "x": 100.0,
-                        "y": 122.9
+                        "y": 122.75
                     },
                     "uuid": "8c34ee82-aa8c-4f11-8aee-b4aab5b3bbbb"
                 },
@@ -64,7 +64,7 @@
                     "description": "セグメント (Edge.Cuts 上)",
                     "pos": {
                         "x": 100.0,
-                        "y": 122.9
+                        "y": 122.75
                     },
                     "uuid": "8c34ee82-aa8c-4f11-8aee-b4aab5b3bbbb"
                 },
@@ -87,7 +87,7 @@
                     "description": "セグメント (Edge.Cuts 上)",
                     "pos": {
                         "x": 100.0,
-                        "y": 122.9
+                        "y": 122.75
                     },
                     "uuid": "8c34ee82-aa8c-4f11-8aee-b4aab5b3bbbb"
                 },
@@ -267,282 +267,6 @@
             ],
             "severity": "warning",
             "type": "lib_footprint_issues"
-        },
-        {
-            "description": "Silkscreen clearance",
-            "items": [
-                {
-                    "description": "D1のリファレンスフィールド",
-                    "pos": {
-                        "x": 121.0,
-                        "y": 101.2
-                    },
-                    "uuid": "8274a5c4-2323-4418-ba69-7ad0c5292437"
-                },
-                {
-                    "description": "セグメント of D1 、F.Silkscreen 上",
-                    "pos": {
-                        "x": 117.49,
-                        "y": 101.55
-                    },
-                    "uuid": "cfffa675-6eff-48c0-991c-ea4c4087dcdd"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance",
-            "items": [
-                {
-                    "description": "円 of C1 、F.Silkscreen 上",
-                    "pos": {
-                        "x": 121.15,
-                        "y": 109.3
-                    },
-                    "uuid": "3fd9b261-02ba-45ab-8b42-f5d4fd24b640"
-                },
-                {
-                    "description": "C1のリファレンスフィールド",
-                    "pos": {
-                        "x": 118.5,
-                        "y": 106.2
-                    },
-                    "uuid": "a9b5974d-f4dd-4480-b3b2-5639f69aefef"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance",
-            "items": [
-                {
-                    "description": "セグメント of C1 、F.Silkscreen 上",
-                    "pos": {
-                        "x": 123.47,
-                        "y": 107.036
-                    },
-                    "uuid": "31a902d7-f936-467a-80d0-8fb150ae4138"
-                },
-                {
-                    "description": "基板上のテキスト '+' ( F.Silkscreen 上)",
-                    "pos": {
-                        "x": 123.2,
-                        "y": 109.0
-                    },
-                    "uuid": "46759fd4-a4b8-4e04-8c23-2926bc7c56d6"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance",
-            "items": [
-                {
-                    "description": "基板上のテキスト '+' ( F.Silkscreen 上)",
-                    "pos": {
-                        "x": 123.2,
-                        "y": 109.0
-                    },
-                    "uuid": "46759fd4-a4b8-4e04-8c23-2926bc7c56d6"
-                },
-                {
-                    "description": "セグメント of C1 、F.Silkscreen 上",
-                    "pos": {
-                        "x": 123.51,
-                        "y": 107.077
-                    },
-                    "uuid": "5f7a1675-6470-4fe7-b328-41acf652e9d5"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance",
-            "items": [
-                {
-                    "description": "基板上のテキスト '+' ( F.Silkscreen 上)",
-                    "pos": {
-                        "x": 123.2,
-                        "y": 109.0
-                    },
-                    "uuid": "46759fd4-a4b8-4e04-8c23-2926bc7c56d6"
-                },
-                {
-                    "description": "セグメント of C1 、F.Silkscreen 上",
-                    "pos": {
-                        "x": 123.55,
-                        "y": 107.119
-                    },
-                    "uuid": "6475eda5-e170-40b3-834a-d4a8ccc90498"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance",
-            "items": [
-                {
-                    "description": "基板上のテキスト '+' ( F.Silkscreen 上)",
-                    "pos": {
-                        "x": 123.2,
-                        "y": 109.0
-                    },
-                    "uuid": "46759fd4-a4b8-4e04-8c23-2926bc7c56d6"
-                },
-                {
-                    "description": "セグメント of C1 、F.Silkscreen 上",
-                    "pos": {
-                        "x": 123.59,
-                        "y": 107.163
-                    },
-                    "uuid": "63b99cc9-a06f-4636-a959-67bb31f14c49"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance",
-            "items": [
-                {
-                    "description": "基板上のテキスト '+' ( F.Silkscreen 上)",
-                    "pos": {
-                        "x": 123.2,
-                        "y": 109.0
-                    },
-                    "uuid": "46759fd4-a4b8-4e04-8c23-2926bc7c56d6"
-                },
-                {
-                    "description": "セグメント of C1 、F.Silkscreen 上",
-                    "pos": {
-                        "x": 123.63,
-                        "y": 107.209
-                    },
-                    "uuid": "eec7f244-31be-49eb-abfa-9dee40b5ca5f"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance",
-            "items": [
-                {
-                    "description": "J3のリファレンスフィールド",
-                    "pos": {
-                        "x": 126.2,
-                        "y": 114.5
-                    },
-                    "uuid": "1bd76abb-6d5d-4e77-bc0a-3cf9960966a2"
-                },
-                {
-                    "description": "基板上のテキスト '-' ( F.Silkscreen 上)",
-                    "pos": {
-                        "x": 126.0,
-                        "y": 113.8
-                    },
-                    "uuid": "a511cfb2-780a-43b8-9e24-c591bd02d22a"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance",
-            "items": [
-                {
-                    "description": "C3のリファレンスフィールド",
-                    "pos": {
-                        "x": 124.8,
-                        "y": 120.2
-                    },
-                    "uuid": "2bdb7464-1f70-41fc-b683-04d56237b4f6"
-                },
-                {
-                    "description": "基板上のテキスト '+' ( F.Silkscreen 上)",
-                    "pos": {
-                        "x": 126.0,
-                        "y": 119.5
-                    },
-                    "uuid": "646f06f8-645a-41b6-a1d7-d8dc5b813ec9"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance",
-            "items": [
-                {
-                    "description": "セグメント of J3 、F.Silkscreen 上",
-                    "pos": {
-                        "x": 129.5,
-                        "y": 113.5
-                    },
-                    "uuid": "57b58faf-fa89-443e-b6aa-f3fbd471b6ba"
-                },
-                {
-                    "description": "J2のリファレンスフィールド",
-                    "pos": {
-                        "x": 131.14,
-                        "y": 113.7
-                    },
-                    "uuid": "911ea0c7-a406-476b-899f-de6d92a2c738"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clipped by solder mask",
-            "items": [
-                {
-                    "description": "基板上のテキスト '-' ( F.Silkscreen 上)",
-                    "pos": {
-                        "x": 123.2,
-                        "y": 104.0
-                    },
-                    "uuid": "2f686eff-f171-4823-9849-223565d3e79a"
-                },
-                {
-                    "description": "パッド 2 [GND] - D1 ( F.Cu 上)",
-                    "pos": {
-                        "x": 123.0,
-                        "y": 103.2
-                    },
-                    "uuid": "cbea8ab1-b739-48d2-b7e9-d50774efc35c"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_over_copper"
-        },
-        {
-            "description": "Silkscreen clipped by solder mask",
-            "items": [
-                {
-                    "description": "基板上のテキスト '+' ( F.Silkscreen 上)",
-                    "pos": {
-                        "x": 123.2,
-                        "y": 109.0
-                    },
-                    "uuid": "46759fd4-a4b8-4e04-8c23-2926bc7c56d6"
-                },
-                {
-                    "description": "PTHパッド 2 [GND] (C1)",
-                    "pos": {
-                        "x": 122.4,
-                        "y": 109.3
-                    },
-                    "uuid": "19da9d8b-51f7-4b9d-9abb-04713c34f158"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_over_copper"
         }
     ]
 }

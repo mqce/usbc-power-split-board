@@ -1,0 +1,59 @@
+(footprint "Spare_5V_IN_1x02_P2.54mm"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "Spare 5V input, two 1.0 mm PTH, 2.54 mm pitch, not assembled")
+  (tags "connector PTH 5V input wire")
+
+  (property "Reference" "REF**" (at 2.3 1.27 0)
+    (layer "F.SilkS")
+    (uuid "f5267ab0-10d3-4ad6-b6c7-e74a2cf3ec37")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "Spare_5V_IN_1x02_P2.54mm" (at 0 4.8 0)
+    (layer "F.Fab")
+    (uuid "545b3922-1413-48ba-a10e-afc969a4b93b")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "456295d1-5cb2-48af-a8d2-6c97f71cd746")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -1.1 -1.1)
+    (end 1.1 3.64)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "3a74a8de-efbc-424d-9d28-6b27adfed25d")
+  )
+
+  (fp_rect
+    (start -0.9 -0.9)
+    (end 0.9 3.44)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "69caa634-6653-4f84-b1d9-4b1b7fa280e9")
+  )
+
+  (pad "1" thru_hole rect
+    (at 0 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "59cd8944-71f4-4519-bfd1-b56864cae991")
+  )
+
+  (pad "2" thru_hole circle
+    (at 0 2.54)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "c0b7051f-2dd3-4877-92db-422bf7904014")
+  )
+
+)

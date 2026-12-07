@@ -4,8 +4,10 @@ J2 (KF301) and J3 (XH) both rot 90, plug/wire entry on the right edge.
 C1: THT radial CP_Radial_D6.3mm_P2.50mm (hand-solder, DNP).
 
 Historical Copper helper used to generate placement/zone ops.
-Do not run: board height later grew from 21.5 mm to 24.3 mm (M2 holes),
-D2/SS34 and C2 were removed, and C3 now sits beside J3.
+Do not run: board height later grew from 21.5 mm for the M2 holes, then was trimmed to 24.0 mm,
+C2 was removed, and C3 now sits beside J3.
+D2 SS34 is back on the current board (anode 5V_SERVO, cathode 5V_ESP);
+the coordinates below are the old 21.5 mm generator, not the live placement.
 """
 import json, re
 from pathlib import Path
@@ -90,7 +92,7 @@ tx = [
 ]
 
 # Collect uuids of existing gr_text so pcb_edit can delete them first
-pcb = (ROOT / "usbc-power-split.kicad_pcb").read_text()
+pcb = (ROOT / "kicad" / "usbc-power-split.kicad_pcb").read_text()
 text_uuids = re.findall(
     r'\(gr_text\s+"[^"]+"[\s\S]*?\(uuid\s+"([0-9a-f-]+)"\)',
     pcb,
